@@ -128,7 +128,3 @@ https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
 https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
 #EXTINF:-1 tvg-id="YLE TV1",YLE TV1
 https://raw.githubusercontent.com/efterk/pers/main/yle.m3u8
-#EXTINF:-1 tvg-id="DRM Test" group-title="DRM Test",WideVine Test
-#KODIPROP:inputstream.adaptive.license_type=widevine
-#KODIPROP:inputstream.adaptive.license_key=https://drm.npoplayer.nl/proxyEngine.aspx
-https://tv.ak.md.npox.nl/L2/6df4976a/ecbe0eda.isml/dash.mpd
