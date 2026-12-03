@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST:Channels
-#EXTINF:-1 tvg-id="ABC-KAAL",ABC-KAAL
-https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Mystery Science Theatre 3K",Mystery Science Theatre 3K
+https://vizioaaaa-mst3k-vizio-eclzp.amagi.tv/playlist/vizioAAAA-mst3k-vizio/playlist.m3u8
 #EXTINF:-1 tvg-id="AMC Thrillers",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Animal Planet BG",Animal Planet BG
@@ -52,14 +52,8 @@ http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
 http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Disney Channel BG",Disney Channel BG
 http://87.120.179.187:8000/play/a010
-#EXTINF:-1 tvg-id="ETV1",ETV1
-https://sb.err.ee/live/etv.m3u8
-#EXTINF:-1 tvg-id="Eurosport 2",Eurosport 2
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Filmbox+ Festival",Filmbox+ Festival
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-#EXTINF:-1 tvg-id="Fox KCPQ",Fox KCPQ
-https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="TF1",TF1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="France 2",France 2
@@ -75,23 +69,17 @@ https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycar
 #EXTINF:-1 tvg-id="Klara",Klara
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
 #EXTINF:-1 tvg-id="KCTV DPRK",KCTV DPRK
-https://streamer.nknews.org/tvdash/stream.mpd
+https://stream.intchoson.com/kctv/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature 4K",Love Nature 4K
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-id="LRT Lituanica",LRT Lituanica
 https://stream-live.lrt.lt/lituanica/master.m3u8
-#EXTINF:-1 tvg-id="KVF1",KVF1
-https://w-live-edge2.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MBC Korea HLAT",MBC Korea HLAT
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Melody",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M1 Moldova",M1 Moldova
 https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
-#EXTINF:-1 tvg-id="Mystery Science Theatre 3K",Mystery Science Theatre 3K
-https://vizioaaaa-mst3k-vizio-eclzp.amagi.tv/playlist/vizioAAAA-mst3k-vizio/playlist.m3u8
-#EXTINF:-1 tvg-id="NBC WHEC",NBC WHEC
-https://amg01942-amg01942c4-stirr-us-10190.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NRK1",NRK1
 http://185.19.191.171:8090/NRK1/index.m3u8
 #EXTINF:-1 tvg-id="ORF1 HD",ORF1 HD
@@ -130,10 +118,6 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
 #EXTINF:-1 tvg-id="TV Monaco",TV Monaco
 https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
-#EXTINF:-1 tvg-id="TVSlo1",TVSlo1
-https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSlo2",TVSlo2
-https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="TVE La2 Cat",TVE La2 Cat
 https://ztnr.rtve.es/ztnr/3987218.m3u8
 #EXTINF:-1 tvg-id="TVE Int",TVE Int
@@ -148,7 +132,15 @@ https://raw.githubusercontent.com/efterk/pers/main/yle.m3u8
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="M4 Sport",M4 Sport
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 tvg-id="KVF1",KVF1
+https://w-live-edge2.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RÚV2",RÚV2
 https://ruvlive.akamaized.net/out/v1/2ff7673de40f419fa5164498fae89089/index.m3u8
+#EXTINF:-1 tvg-id="TVSlo1",TVSlo1
+https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSlo2",TVSlo2
+https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Voyo Sport 1",Voyo Sport 1
 http://89.45.22.101:8011/play/1/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2",Eurosport 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
