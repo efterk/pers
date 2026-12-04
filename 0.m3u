@@ -58,6 +58,8 @@ http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
 http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Disney Channel BG",Disney Channel BG
 http://87.120.179.187:8000/play/a010
+#EXTINF:-1 tvg-id="Euro Indie Music Chart TV",Euro Indie Music Chart TV
+https://57068da1deb21.streamlock.net/euroindiemusic/euroindiemusic/playlist.m3u8
 #EXTINF:-1 tvg-id="Filmbox+ Festival",Filmbox+ Festival
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 tvg-id="TF1",TF1
