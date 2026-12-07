@@ -56,10 +56,16 @@ http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
 http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Disney Channel BG",Disney Channel BG
 http://87.120.179.187:8000/play/a010
-#EXTINF:-1 tvg-id="Eurosport 2",Eurosport 2 BG
+#EXTINF:-1 tvg-id="ERT Cosmos",ERT Cosmos
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+#EXTINF:-1 tvg-id="ERT Kids",ERT Kids
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
+#EXTINF:-1 tvg-id="Eurosport 2 BG",Eurosport 2 BG
 http://213.91.179.28:8000/play/a04b
-#EXTINF:-1 tvg-id="Eurosport 2",Eurosport 2 DE
+#EXTINF:-1 tvg-id="Eurosport 2 DE",Eurosport 2 DE
 http://46.244.99.71:8181/stream/74/index.m3u8
+#EXTINF:-1 tvg-id="Eurovision Sport",Eurovision Sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1 tvg-id="Filmbox+ Festival",Filmbox+ Festival
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 tvg-id="TF1",TF1
@@ -70,6 +76,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="GPB 1TV",GPB 1TV
 https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+#EXTINF:-1 tvg-id="Hebei TV 4K",Hebei TV 4K
+https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-id="hr-fernsehen",hr-fernsehen
 https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="HRT1",HRT1
@@ -104,6 +112,8 @@ https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 http://team-tv.co:81/rai1/index.m3u8
 #EXTINF:-1 tvg-id="RAI Movie",RAI Movie
 http://team-tv.co:81/raimovie/index.m3u8
+#EXTINF:-1 tvg-id="RAI Storia",RAI Storia
+http://team-tv.co:81/raistoria/index.m3u8
 #EXTINF:-1 tvg-id="RCN Novelas",RCN Novelas
 https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RIK Sat",RIK Sat
@@ -126,6 +136,8 @@ https://ruv-web-live.akamaized.net/streymi/ruverl/ruverl.m3u8
 http://181.78.14.26:4000/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="TMF",TMF
 https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
+#EXTINF:-1 tvg-id="TravelXP 4K",TravelXP 4K
+http://88.212.7.14/live/travel_xp_4k/index.m3u8
 #EXTINF:-1 tvg-id="TRT1",TRT1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TVCG MNE",TVCG MNE
