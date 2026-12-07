@@ -46,8 +46,6 @@ http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Cartoonito BG",Cartoonito BG
 http://213.91.179.28:8000/play/a0c7
-#EXTINF:-1 tvg-id="CBS KTVQ",CBS KTVQ
-https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-15",CCTV-15
 http://74.91.26.218:82/live/cctv15hd.m3u8
 #EXTINF:-1 tvg-id="CH4 UK",CH4 UK
@@ -58,8 +56,10 @@ http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
 http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Disney Channel BG",Disney Channel BG
 http://87.120.179.187:8000/play/a010
-#EXTINF:-1 tvg-id="Euro Indie Music Chart TV",Euro Indie Music Chart TV
-https://57068da1deb21.streamlock.net/euroindiemusic/euroindiemusic/playlist.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2",Eurosport 2 BG
+http://213.91.179.28:8000/play/a04b
+#EXTINF:-1 tvg-id="Eurosport 2",Eurosport 2 DE
+http://46.244.99.71:8181/stream/74/index.m3u8
 #EXTINF:-1 tvg-id="Filmbox+ Festival",Filmbox+ Festival
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 tvg-id="TF1",TF1
@@ -158,5 +158,3 @@ https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
 https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Voyo Sport 1",Voyo Sport 1
 http://89.45.22.101:8011/play/1/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport 2",Eurosport 2
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
