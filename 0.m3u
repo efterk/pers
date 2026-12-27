@@ -2,26 +2,26 @@
 #PLAYLIST:Channels
 #EXTINF:-1 tvg-id="Mystery Science Theatre 3K",Mystery Science Theatre 3K
 https://vizioaaaa-mst3k-vizio-eclzp.amagi.tv/playlist/vizioAAAA-mst3k-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="Melody",Melody
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBC One",BBC One
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBC Two",BBC Two
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBC Four",BBC Four
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CH4 UK",CH4 UK
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Carol Burnett Show",Carol Burnett Show
+https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
 #EXTINF:-1 tvg-id="AMC Thrillers",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Azteca Uno",Azteca Uno
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 tvg-id="Animal Planet BG",Animal Planet BG
-http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 tvg-id="Arirang TV",Arirang TV
 https://freem3u.xyz/api/live/play.m3u8?vid=111
 #EXTINF:-1 tvg-id="H1 Sat",H1 Sat
 https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
-#EXTINF:-1 tvg-id="AXN Black RO",AXN Black RO
-http://85.14.32.26:8800/udp/239.100.10.17:5000
-#EXTINF:-1 tvg-id="AXN White BG",AXN White BG
-http://85.14.32.26:8800/udp/239.100.10.18:5000
-#EXTINF:-1 tvg-id="BBC Four",BBC One
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BBC Four",BBC Two
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BBC Four",BBC Four
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Bold & Beautiful",Bold & Beautiful
 https://linear-1033.frequency.stream/dist/vesper/1033/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="BR Sud",BR Sud
@@ -36,20 +36,12 @@ http://185.97.73.187:11000/play/novahd/index.m3u8
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="bTV HD",bTV HD
 http://185.97.73.187:11000/play/btvhd/index.m3u8
-#EXTINF:-1 tvg-id="Carol Burnett Show",Carol Burnett Show
-https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
-#EXTINF:-1 tvg-id="Cartoon Network BG",Cartoon Network BG
-http://213.91.179.28:8000/play/a08g
-#EXTINF:-1 tvg-id="Cartoon Network JP",Cartoon Network JP
-http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="Cartoon Network TR",Cartoon Network TR
 http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="Cartoonito BG",Cartoonito BG
-http://213.91.179.28:8000/play/a0c7
+#EXTINF:-1 tvg-id="Cartoon Network SG",Cartoon Network SG
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 #EXTINF:-1 tvg-id="CCTV-15",CCTV-15
 http://74.91.26.218:82/live/cctv15hd.m3u8
-#EXTINF:-1 tvg-id="CH4 UK",CH4 UK
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CT1 HD",CT1 HD
 http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="CT2 HD",CT2 HD
@@ -76,8 +68,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="GPB 1TV",GPB 1TV
 https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
-#EXTINF:-1 tvg-id="Hebei TV 4K",Hebei TV 4K
-https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-id="hr-fernsehen",hr-fernsehen
 https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="HRT1",HRT1
@@ -94,8 +84,6 @@ https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 https://stream-live.lrt.lt/lituanica/master.m3u8
 #EXTINF:-1 tvg-id="MBC Korea HLAT",MBC Korea HLAT
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Melody",Melody
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M1 Moldova",M1 Moldova
 https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
 #EXTINF:-1 tvg-id="MTV3 Finland",MTV3 Finland
@@ -170,5 +158,3 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u
 https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSlo2",TVSlo2
 https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="Voyo Sport 1",Voyo Sport 1
-http://89.45.22.101:8011/play/1/index.m3u8
