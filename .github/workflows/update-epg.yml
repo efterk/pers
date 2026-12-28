@@ -3,7 +3,7 @@ on:
   schedule:
     - cron: "17 3 * * *"        # every day at 03:17 UTC
   push:
-    paths: ["0.xml", "extra_epg.py"]
+    paths: ["0.m3u", "build_epg.py", "extra_epg.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,10 +11,19 @@ concurrency: update-epg
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 extra_epg.py 0.xml
-      - run: |
+      - uses: actions/checkout@v5
+      - name: Collect listings from the free guide feeds
+        env:
+          PLAYLIST_URL: file://${{ github.workspace }}/0.m3u
+        run: python3 build_epg.py
+      - name: Add the official channel schedules
+        run: python3 extra_epg.py 0.xml epg.xml
+      - name: Show where each channel came from
+        run: cat epg_report.csv
+      - name: Save the new guide
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add 0.xml
