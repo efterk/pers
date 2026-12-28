@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Fill channels in an XMLTV guide from the broadcasters' own schedule pages.
+"""Finish an XMLTV guide: add the channels that only the broadcasters list.
 
-Usage:  python extra_epg.py 0.xml
+Usage:  python extra_epg.py 0.xml epg.xml    new guide from build_epg.py -> 0.xml
+        python extra_epg.py 0.xml            only refresh the channels below
 
-Only the channels in CHANNELS are touched; everything else in the file is left
-exactly as it was. If a site cannot be read, that channel keeps the programmes
-it already has. Needs Python 3.9+ (on Windows also: pip install tzdata).
+Channels in CHANNELS are read from the broadcasters' own schedule pages. If a
+source fails, a channel keeps the listings it already had in 0.xml. Needs
+Python 3.9+ (on Windows also: pip install tzdata).
 """
 import html, json, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -176,7 +177,7 @@ def kctv(today):
     return out
 
 
-CHANNELS = {   # display name in the guide: reader (None = no source, filler only)
+CHANNELS = {   # display name in the guide: reader (None = no official source)
     "CCTV-15": cctv15,
     "ERT Kids": None,
     "GPB 1TV": None,
@@ -244,41 +245,83 @@ def to_xml(cid, p):
     return "\n".join(x + ["  </programme>"])
 
 
-def main(path):
-    with open(path, encoding="utf-8", newline="") as f:
+PROGRAMME = re.compile(r"[ \t]*<programme\b([^>]*?)(?:/>|>.*?</programme>)", re.S)
+
+def read_guide(path):
+    """-> text before the programmes, {channel name: id}, {id: [programme xml]}"""
+    with open(path, encoding="utf-8") as f:
         guide = f.read()
-    ids = {html.unescape(n): html.unescape(i) for i, n in
-           re.findall(r'<channel id="([^"]*)">\s*<display-name[^>]*>([^<]*)<', guide)}
-    today = datetime.now(TARGET).date()
+    first = PROGRAMME.search(guide)
+    head = guide[:first.start() if first else guide.rindex("</tv>")]
+    ids = {html.unescape(n): i for i, n in
+           re.findall(r'<channel id="([^"]*)">\s*<display-name[^>]*>([^<]*)<', head)}
+    progs = {i: [] for i in ids.values()}
+    for m in PROGRAMME.finditer(guide):
+        cid = re.search(r'\bchannel="([^"]*)"', m[1])
+        if cid and cid[1] in progs:
+            progs[cid[1]].append(m[0].rstrip())
+    return head.rstrip(), ids, progs
+
+
+def stop_time(x):
+    return datetime.strptime(re.search(r'\bstop="([^"]*)"', x)[1], "%Y%m%d%H%M%S %z")
+
+
+def upcoming(progs, now):
+    """The programmes with real listings that have not finished yet."""
+    return [x for x in progs if f">{NO_INFO}</title>" not in x and 'stop="' in x and stop_time(x) > now]
+
+
+def main(path, base=None):
+    head, ids, progs = read_guide(base or path)
+    _, old_ids, old_progs = read_guide(path)
+    now = datetime.now(timezone.utc)
+    today = now.astimezone(TARGET).date()
     begin = datetime.combine(today, datetime.min.time(), TARGET).astimezone(timezone.utc)
-    failed = 0
-    for name, reader in CHANNELS.items():
-        if name not in ids:
-            print(f"{name}: not in the guide, skipped")
-            continue
-        try:
-            items = reader(today) if reader else []
-            if reader and not any(p["start"] >= begin for p in items):
-                raise ValueError("the site returned no upcoming programmes")
-        except Exception as e:                             # keep what is already there
-            print(f"{name}: FAILED, left unchanged ({type(e).__name__}: {e})")
-            failed += 1
-            continue
-        items = tidy(items, begin)
-        cid = html.escape(ids[name])
-        guide = re.sub(r'\s*<programme\b[^>]*\bchannel="%s"[^>]*>.*?</programme>' % re.escape(cid),
-                       "", guide, flags=re.S)
-        head, tail = guide.rsplit("</tv>", 1)
-        guide = head.rstrip() + "\n" + "\n".join(to_xml(ids[name], p) for p in items) + "\n</tv>" + tail
-        real = [p for p in items if p["title"] != NO_INFO]
-        until = max(p["end"] for p in real).astimezone(TARGET).strftime("%d %b %H:%M") if real else "-"
-        print(f"{name}: {len(real)} programmes, until {until}")
-    with open(path, "w", encoding="utf-8", newline="") as f:
-        f.write(guide)
-    return failed
+    end = begin + timedelta(days=MIN_DAYS)
+
+    def previous(name):
+        """This channel's listings from the last guide, under its current id."""
+        kept = upcoming(old_progs.get(old_ids.get(name), []), now)
+        if not kept:
+            return []
+        cid = ids[name]
+        kept = [re.sub(r'\bchannel="[^"]*"', lambda _: f'channel="{cid}"', x, count=1) for x in kept]
+        return kept + [to_xml(html.unescape(cid), p) for p in filler(max(map(stop_time, kept)), end)]
+
+    kept_old, empty = [], []
+    for name, cid in ids.items():
+        reader = CHANNELS.get(name)
+        if reader:
+            try:
+                items = reader(today)
+                if not any(p["start"] >= begin for p in items):
+                    raise ValueError("the site returned no upcoming programmes")
+                items = tidy(items, begin)
+                progs[cid] = [to_xml(html.unescape(cid), p) for p in items]
+                until = max(p["end"] for p in items if p["title"] != NO_INFO).astimezone(TARGET)
+                print(f"{name}: OK, listings until {until:%d %b %H:%M}")
+                continue
+            except Exception as e:
+                print(f"{name}: official site FAILED ({type(e).__name__}: {e})")
+                progs[cid] = previous(name) or progs[cid]
+                kept_old.append(name)
+        elif not upcoming(progs[cid], now):
+            older = previous(name)
+            if older:
+                progs[cid] = older
+                kept_old.append(name)
+        if not upcoming(progs[cid], now):
+            progs[cid] = [to_xml(html.unescape(cid), p) for p in filler(begin, end)]
+            empty.append(name)
+
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join([head] + [x for cid in ids.values() for x in progs[cid]]) + "\n</tv>\n")
+    print(f"{len(ids) - len(empty)} of {len(ids)} channels have listings")
+    print("No listings:", ", ".join(empty) or "none")
+    if kept_old:
+        print("::warning::Could not refresh, kept earlier listings: " + ", ".join(kept_old))
 
 
 if __name__ == "__main__":
-    n = main(sys.argv[1] if len(sys.argv) > 1 else "0.xml")
-    if n:
-        print(f"::warning::{n} channel(s) could not be refreshed")
+    main(*(sys.argv[1:3] or ["0.xml"]))
