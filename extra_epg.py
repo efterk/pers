@@ -189,6 +189,7 @@ CHANNELS = {   # display name in the guide: reader (None = no official source)
     "RÚV2": lambda today: ruv("ruv2", today),
     "KVF1": kvf1,
 }
+NO_CARRY = {"H1 Sat"}      # earlier listings were another channel's (domestic Armenia 1): never keep them
 OUTDATED = {"pbs-wedq"}   # ids in the first guide whose listings were another channel's (WEDU)
 
 
@@ -264,6 +265,12 @@ def read_guide(path):
     return head.rstrip(), ids, progs
 
 
+def fix_accents(x):
+    """Some feeds lose a backslash and write "Prau00e7a" for "Praça"; repair the visible text."""
+    letter = lambda m: html.escape(chr(int(m[1], 16)), quote=False)
+    return re.sub(r">[^<]+<", lambda t: re.sub(r"u(00[a-f][0-9a-f]|01[0-7][0-9a-f])", letter, t[0]), x)
+
+
 def stop_time(x):
     return datetime.strptime(re.search(r'\bstop="([^"]*)"', x)[1], "%Y%m%d%H%M%S %z")
 
@@ -275,6 +282,7 @@ def upcoming(progs, now):
 
 def main(path, base=None):
     head, ids, progs = read_guide(base or path)
+    progs = {i: [fix_accents(x) for x in xs] for i, xs in progs.items()}
     _, old_ids, old_progs = read_guide(path)
     now = datetime.now(timezone.utc)
     today = now.astimezone(TARGET).date()
@@ -284,7 +292,7 @@ def main(path, base=None):
     def previous(name):
         """This channel's listings from the last guide, under its current id."""
         old = old_ids.get(name)
-        kept = [] if old in OUTDATED else upcoming(old_progs.get(old, []), now)
+        kept = [] if old in OUTDATED or name in NO_CARRY else upcoming(old_progs.get(old, []), now)
         if not kept:
             return []
         cid = ids[name]
