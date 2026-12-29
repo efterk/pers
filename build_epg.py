@@ -127,7 +127,7 @@ CHANNELS = {
     "MTV3 Finland":        (["fi"], ["FI1"], ["MTV3", "MTV 3"]),
     "NRK1":                (["no"], ["NO1"], ["NRK1"]),
     "ORF1 HD":             (["at"], ["AT1"], ["ORF1", "ORF eins"]),
-    "PBS WEDQ":            (["us"], ["US_LOCALS1", "US2"], ["WEDQ", "WEDQ DT", "PBS WEDQ", "~WEDQ", "~WEDU"]),
+    "PBS WEDQ":            (["us"], ["US_LOCALS1", "US2"], ["~WEDQ4", "~WEDQ DT4"]),   # channel 3.4 only: WEDU, and some entries called just "WEDQ", carry other programmes
     "PBS Kids Pacific":    (["us"], ["US2"], ["PBS Kids Pacific", "PBS Kids West", "PBS Kids"]),
     "RAI1":                (["it"], ["IT1"], ["Rai 1", "Rai Uno"]),
     "RAI Movie":           (["it"], ["IT1"], ["Rai Movie"]),

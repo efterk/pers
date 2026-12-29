@@ -189,6 +189,7 @@ CHANNELS = {   # display name in the guide: reader (None = no official source)
     "RÚV2": lambda today: ruv("ruv2", today),
     "KVF1": kvf1,
 }
+OUTDATED = {"pbs-wedq"}   # ids in the first guide whose listings were another channel's (WEDU)
 
 
 # ---- shared clean-up and output -------------------------------------------
@@ -282,7 +283,8 @@ def main(path, base=None):
 
     def previous(name):
         """This channel's listings from the last guide, under its current id."""
-        kept = upcoming(old_progs.get(old_ids.get(name), []), now)
+        old = old_ids.get(name)
+        kept = [] if old in OUTDATED else upcoming(old_progs.get(old, []), now)
         if not kept:
             return []
         cid = ids[name]
