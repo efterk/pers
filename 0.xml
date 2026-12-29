@@ -34242,35 +34242,142 @@
     <title lang="lt">Amžinas miestas</title>
     <desc lang="lt">Pažintinė kelionė po Romos bažnyčias ir muziejus. Ved. Donatas Puslys.</desc>
   </programme>
-  <programme start="20270103221000 +0100" stop="20270103231000 +0100" channel="LRT Lituanica">
+  <programme start="20270103221000 +0100" stop="20270103233500 +0100" channel="LRT Lituanica">
     <title lang="lt">Koncertas „Hiperbolės“ legendos grįžta garsiai“</title>
     <desc lang="lt">Dalyvauja legendinės grupės nariai bei svečiai. 2025 m.</desc>
   </programme>
-  <programme start="20270103231000 +0100" stop="20270104021000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270103233500 +0100" stop="20270104000000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Dviračio savaitė</title>
+    <desc lang="lt">Humoristinė aktualijų programa. Ved. Augustinas Gricius.</desc>
   </programme>
-  <programme start="20270104021000 +0100" stop="20270104051000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270104000000 +0100" stop="20270104002500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Langas į valdžią</title>
+    <desc lang="lt">Aktualijų programa. Ved. Rita Miliūtė.</desc>
   </programme>
-  <programme start="20270104051000 +0100" stop="20270104081000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270104002500 +0100" stop="20270104005500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Pasienis (subtitruota)</title>
+    <desc lang="lt">Dokumentinė programa. Ved. Timūras Augucevičius.</desc>
   </programme>
-  <programme start="20270104081000 +0100" stop="20270104111000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270104005500 +0100" stop="20270104014500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Istorijos detektyvai (subtitruota)</title>
+    <desc lang="lt">Istorinė publicistika. Ved. Virginijus Savukynas.</desc>
   </programme>
-  <programme start="20270104111000 +0100" stop="20270104141000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270104014500 +0100" stop="20270104024000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Vakare su Audrium Giržadu</title>
+    <desc lang="lt">Pramoginė pokalbių programa.</desc>
   </programme>
-  <programme start="20270104141000 +0100" stop="20270104171000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270104024000 +0100" stop="20270104033000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Išmaniosios vaizdo klastotės. Tamsioji interneto pusė</title>
+    <desc lang="lt">Dokumentinis filmas. 2024 m. Rež. Osvaldas Bručas. Lietuva.</desc>
   </programme>
-  <programme start="20270104171000 +0100" stop="20270104201000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270104033000 +0100" stop="20270104043000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Vilnius Jazz 2025</title>
+    <desc lang="lt">Dominique Pifarély – François Couturier (Prancūzija).</desc>
   </programme>
-  <programme start="20270104201000 +0100" stop="20270104231000 +0100" channel="LRT Lituanica">
-    <title lang="en">No information</title>
+  <programme start="20270104043000 +0100" stop="20270104045200 +0100" channel="LRT Lituanica">
+    <title lang="lt">Panorama</title>
   </programme>
-  <programme start="20270104231000 +0100" stop="20270105000000 +0100" channel="LRT Lituanica">
+  <programme start="20270104045200 +0100" stop="20270104050000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Sportas. Orai</title>
+  </programme>
+  <programme start="20270104050000 +0100" stop="20270104050200 +0100" channel="LRT Lituanica">
+    <title lang="lt">Lietuvos Respublikos himnas</title>
+  </programme>
+  <programme start="20270104050200 +0100" stop="20270104080000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Labas rytas, Lietuva</title>
+  </programme>
+  <programme start="20270104080000 +0100" stop="20270104082500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Pasienis (subtitruota)</title>
+    <desc lang="lt">Dokumentinė programa. Ved. Timūras Augucevičius.</desc>
+  </programme>
+  <programme start="20270104082500 +0100" stop="20270104092000 +0100" channel="LRT Lituanica">
+    <title lang="lt">1 000 pasaulio stebuklų (subtitruota)</title>
+    <desc lang="lt">Kelionių dokumentika.</desc>
+  </programme>
+  <programme start="20270104092000 +0100" stop="20270104094500 +0100" channel="LRT Lituanica">
+    <title lang="lt">7 Kauno dienos</title>
+    <desc lang="lt">Aktualijų programa.</desc>
+  </programme>
+  <programme start="20270104094500 +0100" stop="20270104101000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Išaušus dienai X (subtitruota)</title>
+    <desc lang="lt">Programa, skirta pilietinei gynybai ir pasiruošimui ekstremaliosioms situacijoms. Ved. Mantas Vilimas.</desc>
+  </programme>
+  <programme start="20270104101000 +0100" stop="20270104110500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Išmaniosios vaizdo klastotės. Tamsioji interneto pusė</title>
+    <desc lang="lt">Dokumentinis filmas. 2024 m. Rež. Osvaldas Bručas. Lietuva.</desc>
+  </programme>
+  <programme start="20270104110500 +0100" stop="20270104113000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Atgyjančios sodybos</title>
+    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
+  </programme>
+  <programme start="20270104113000 +0100" stop="20270104120000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Atgyjančios sodybos</title>
+    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
+  </programme>
+  <programme start="20270104120000 +0100" stop="20270104120500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Vizionieriai</title>
+    <desc lang="lt">Anastasia Sosunova.</desc>
+  </programme>
+  <programme start="20270104120500 +0100" stop="20270104123000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Spėk ir atspėk</title>
+    <desc lang="lt">Pramoginis žaidimas. Ved. Žygimantas Gečas.</desc>
+  </programme>
+  <programme start="20270104123000 +0100" stop="20270104130000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Kas ir kodėl?</title>
+    <desc lang="lt">Intelektinė viktorina. Ved. Darius Jurgelevičius.</desc>
+  </programme>
+  <programme start="20270104130000 +0100" stop="20270104153000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Laba diena, Lietuva</title>
+  </programme>
+  <programme start="20270104153000 +0100" stop="20270104155500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Pasienis (subtitruota)</title>
+    <desc lang="lt">Dokumentinė programa. Ved. Timūras Augucevičius.</desc>
+  </programme>
+  <programme start="20270104155500 +0100" stop="20270104163000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Kultūros diena</title>
+    <desc lang="lt">Kultūros įvykių žurnalas.</desc>
+  </programme>
+  <programme start="20270104163000 +0100" stop="20270104170000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Spėk ir atspėk</title>
+    <desc lang="lt">Pramoginis žaidimas. Ved. Žygimantas Gečas.</desc>
+  </programme>
+  <programme start="20270104170000 +0100" stop="20270104173000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Kas ir kodėl?</title>
+    <desc lang="lt">Intelektinė viktorina. Ved. Darius Jurgelevičius.</desc>
+  </programme>
+  <programme start="20270104173000 +0100" stop="20270104183000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Svarbi valanda</title>
+  </programme>
+  <programme start="20270104183000 +0100" stop="20270104193000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Daiktų istorijos (subtitruota)</title>
+    <desc lang="lt">Istorinė publicistika. Ved. Saulius Pilinkus.</desc>
+  </programme>
+  <programme start="20270104193000 +0100" stop="20270104200000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Panorama</title>
+  </programme>
+  <programme start="20270104200000 +0100" stop="20270104202000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Dienos tema</title>
+  </programme>
+  <programme start="20270104202000 +0100" stop="20270104203000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Sportas. Orai</title>
+  </programme>
+  <programme start="20270104203000 +0100" stop="20270104212500 +0100" channel="LRT Lituanica">
+    <title lang="lt">LRT forumas</title>
+    <desc lang="lt">Diskusijų programa. Ved. Edmundas Jakilaitis.</desc>
+  </programme>
+  <programme start="20270104212500 +0100" stop="20270104221500 +0100" channel="LRT Lituanica">
+    <title lang="lt">Išmaniosios vaizdo klastotės. Tamsioji interneto pusė</title>
+    <desc lang="lt">Dokumentinis filmas. 2024 m. Rež. Osvaldas Bručas. Lietuva.</desc>
+  </programme>
+  <programme start="20270104221500 +0100" stop="20270104224000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Atgyjančios sodybos</title>
+    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
+  </programme>
+  <programme start="20270104224000 +0100" stop="20270104234000 +0100" channel="LRT Lituanica">
+    <title lang="lt">Atgyjančios sodybos</title>
+    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
+  </programme>
+  <programme start="20270104234000 +0100" stop="20270105000000 +0100" channel="LRT Lituanica">
     <title lang="en">No information</title>
   </programme>
   <programme channel="MBC Korea HLAT" start="20261229001000 +0900" stop="20261229003000 +0900">
