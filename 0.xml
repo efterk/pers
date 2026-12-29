@@ -10,7 +10,7 @@
   <channel id="AMC Thrillers"><display-name>AMC Thrillers</display-name><icon src="https://metadata-static.plex.tv/8/gracenote/8ae37bfcb546105cec4fc3128df1e7ba.jpg" /></channel>
   <channel id="Azteca Uno"><display-name>Azteca Uno</display-name><icon src="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png" /></channel>
   <channel id="Arirang TV"><display-name>Arirang TV</display-name><icon src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIQAAAAjCAYAAABVXaLxAAAIWElEQVR4nO2be7BXVRXHP9x7wXiIYqL4QExFblqhomgpIr4KzbTygdUQvl+hTklWjjg6NmVlL7WZaiqcSi0LS8onKDlcEXygKCrq+Eh8XxC5gGkqzna+R9cs13kx41x/l9/3n3v3+u2zz9r7fPd67XN6LR1yIA2Og4HzgY8Bs4GvAv9r9El1F1oaXP+xwL+AUcBGwJeAYz8EejUsGpkQvYErAvmG3aBLj0EjE2IgsHkg/1M36NJj0MiEWA7MMu3XgKOA/3ajTg2PtgaewJvA/sAZQCtwNfD0h0CvhkYdQmyq4G0XYBtgELAGeBFYBHQA93TDYvyiG+7ZY1GFEJ/RLvwC8JGSvrcDU/T3g0KrrMMHjT7A6yX3aFG/RklzW7Wxe8vlvuI7FNUhBmj3rU0a92VgeoV+OwCHAiOBjyZ9CvoOBh4HvqKJXeP6zwR+mHPtMKWkycJtUhI7pSxlNXA08Iz7rR9wGLAf8ElgM2A9YCXwBDAH+CPwWMm8twJ+X9LHowu4X+M/WuO6VJ85XDqPFCF6abxFcrU/k7XPJcS+wOXAlkb2mJSZByyRbHtgkqyHx/YFiqeF/RXw9ZqLcojqDil4vMr99j3gB8E1abKTRaKqOBH4rek7SONPFKHK8CPg7II+pwKX1Zy7xZF6kEXYCfi2iF2Gh4Evpr8RIQ7T7rM4W5PMw3QNaDEjhyhpdz4IjHDyB4DFwBvBNcl0f9fs2PSQz3R90oN6yclmamdYJGIvBP4f3Cftkp8CdxrZoSLHYCN7CpgPdEp+oNJgi18DJ1dcr5Qh/SPol0j8KW0uj00Vv0VIRLjIyJNl/afWHVlKr1saawtPiAOAm9ziTQDuzrlxhmSSn3Sy1dpZ3g//XeY7QyLA14C/lNzDIk3s46Z9F7Cb63MBcK6TpVjolzXuk6zC9017rsj4t8zEChtLNtZdn8h4i5O1iUgbGNm/gc8X6HGVrKJFnlueZixvlzZSZI1Gy8X1NrKp1pcOdWR4SD6njAxox3Q6WXIL2znZdo4MCT+vSYZhjgw4vRPWD8jw55pkuNCR4VwF2Fc7MqC5H6ydbvGNYNw9HBkS7ijRZWYgWx3IphsyJKvwiQLXND9wuxMsIazJWgGMyblpHlYE8vVde3zQxytVhs8Gv9/p2gcFfWbUuEcKXM8x7YkiSBFWBQ/Wb4iE3QNZ9MAt9nHt14JMbqpxQ8tlMcuKdPe59sYZIU5TfSFDiiOWlgxm0c/52Awvu/bnXPulihbIYk/Xfgu4zcm86abCLswwTNYkw0QF01Xgfbq3BAnjXLuzgm4HuPZstwHbdeKbISUFyyro6+Oe1owQFxhhMiW3VhjMYkhgDbpcXJF81d6uT0fN+yCzbTE/mPxo114st1YFNh28pgYZUOps0eXavYPdXmYddgkyG+8irY7J0i+oqO8Orr2yRcHKRkY4tWCAHYHhgXznQPagCyj3VG3DYl5FxTMMD8zwda6dVVSL+uRhjHZXhhNq6NZLGYGFD7QTGfo7mbduHpH7m23+T65hV9M+J+ifB2+tnmrRCyUZlgfsyzBApekFgSn0Jo1gopHvzLtXHrzLIbBmkS5luzDDKeb/GQVuc4KIZzFK2YbFQtfel/djbolO/pqVbtzTzP8Pm9SyDOMCi9bR4nb30iCCRlW5BSrT9hcxsqJVS86Dut61PRtfWIuzj/1d+/XAPEZB5/wKY6cdvpdp+1pMhuOBK7VL7W6PKnw3u7Z3Zc8D9xbo1BpYu1tNraZN2U2GRQVjeURnQNe3OJYM1cPP0Bf4jhhpTfU2SkvbtSjD3MArnIXoGxDihhrKZ/i0a3courfYy7XvC1LiCGnuQ438raDPRaaC2a6AeIja3gJ2uTXoFwTEN5botHsQ+NlrhjurtHXJeBkuds8ZJQBz2nQw01fCPjJh0zSB8WbCHgOkzBbBbx3uAGqcxraoewC2Y5DJ+B24ZbAoVd1Smq9Fqjs8InLvoaKWX8QRekA7qWZjMcutwT469yjS3yOydnY+/u2wUcqw/lMw5nnANwN5KlKtadPut2laf+eX8jBFg1wZ/O7TqMh3zqlwD4souPLBYlTn8K4rDykLWWXcwLYVSTtVRPRW0sc2kf5la+Bd8RJ3PuSDVkSYCYHL209kGJNzr3eeWYtq93WRSro/0TU+jSIo1+7q2ktqBD8ZfPywLCis+HOLV2uktqmv17sMJ+mMYFLQzxfLvLt4uiQVHhiU431W9pzK9hZ9VLFM8cRfVVJ/SIF1HhnI5p4Ica0uqoJnVLTKThVHBi7lZbezBga+v2780DeYjLdCrQFp7qnwToPFlIr9nlMw9xu1/U5e5h7ehiojW5StwejgdYAo5jglkKEawxE682g38kuDM5DOTN+sMJUu/F2BcqtkEUZoR2SYHPSd5wKyY4L4YRb1MN7EORm8nxwbpVE177NY4+SdIr6pBW037mqToFg2163BpOBlpLLY5tRAFpHoLlc6yMPzehaTg3jnpiy7tEoer2DyEAVmrSY1vDY4WkZm6Q9O5t967gz6VK0LZFgdjOEPxN6Q/jZtnlbzPigzSNH7cQoWB2jHL1QV0L+3uYHmbI/TL3d9/BqsqRBQ3q26UIYXCt4ZvUL9T5B73krW5VkFxrfpzOhVVYu3dde/a9F7wpdbTdRDqj+c7q5492WmRv9yq4n6ONxdMc9mLk1CrFs4M/i46Vu20STEuoOU6fzYzfYWH3g3CbFuYJDSdJtELI3eeW0SoufjIL2+b19qXqHakD8HauhP+Zp4PzYzNYnBqqn4Q7c5eu/y8WiAJiF6FtKh1Vk5M1qiTykuKZpxkxA9CymDSO4gFb5SESpVXNP3Lqmqms41om9R3gPwNvsPvPx4RxwzAAAAAElFTkSuQmCC" /></channel>
-  <channel id="H1 Sat"><display-name>H1 Sat</display-name><icon src="http://dtil.tmsimg.com/assets/s102897_ll_h15_aa.png?w=360&amp;h=270" /></channel>
+  <channel id="H1 Sat"><display-name>H1 Sat</display-name></channel>
   <channel id="Bold &amp; Beautiful"><display-name>Bold &amp; Beautiful</display-name><icon src="https://metadata-static.plex.tv/0/plex/043e4024-8dc8-48d1-9f64-6f4ff3b99eaa.jpg" /></channel>
   <channel id="BR Sud"><display-name>BR Sud</display-name></channel>
   <channel id="BNT1 SD"><display-name>BNT1 SD</display-name><icon src="https://tv.boxbg.net/img/logos/29.jpg" /></channel>
@@ -7950,1262 +7950,145 @@
     <icon src="https://img.arirang.com/v1/AUTH_d52449c16d3b4bbca17d4fffd9fc44af/public/images/202612/3846733914160759714.jpg" />
     <episode-num system="onscreen">E10</episode-num>
   </programme>
-  <programme channel="H1 Sat" start="20261228054000 +0000" stop="20261228074500 +0000">
-    <title lang="en">Early In The Morning</title>
-    <desc lang="en">Early in the Morning with hosts Erik Antaranyan, Tina Khachatryan, Arman Margaryan and Hermine Stepanyan will start every working day with a traditional Good Morning.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362382_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228074500 +0000" stop="20261228082500 +0000">
-    <title lang="en">Ransom</title>
-    <desc lang="en">Based on the story of an Armenian ex-policeman who moved from Armenia to the United States and served for the FBI division responsible for investigating ethnic criminal groups' crime.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362848_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228082500 +0000" stop="20261228085000 +0000">
-    <title lang="en">Art Studio</title>
-    <date>2010</date>
-    <category lang="en">Art</category>
-    <icon src="http://dtil.tmsimg.com/assets/p8010227_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228085000 +0000" stop="20261228090000 +0000">
-    <title lang="en">Today</title>
-    <date>2012</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9127593_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228090000 +0000" stop="20261228091500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228091500 +0000" stop="20261228095000 +0000">
-    <title lang="en">A Week in Church Life</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362452_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228095000 +0000" stop="20261228102000 +0000">
-    <title lang="en">Armenians</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362447_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228102000 +0000" stop="20261228105000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228105000 +0000" stop="20261228123500 +0000">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p809747_b_h8_al.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVMA</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>18+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>18+</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261228123500 +0000" stop="20261228124500 +0000">
-    <title lang="en">Today</title>
-    <date>2012</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9127593_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228124500 +0000" stop="20261228130000 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261228130000 +0000" stop="20261228132500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228132500 +0000" stop="20261228135500 +0000">
-    <title lang="en">Planet of Whys</title>
-    <desc lang="en">Planet of Whys is a new window to the endless world of knowledge.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362851_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228135500 +0000" stop="20261228150000 +0000">
-    <title lang="en">Canticle Of Canticles</title>
-    <desc lang="en">Focusing on the Armenian song from medieval canticles to bard songs of the late 1980s.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362800_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228150000 +0000" stop="20261228153000 +0000">
-    <title lang="en">Mother's Club</title>
-    <date>2015</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p12117388_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228153000 +0000" stop="20261228160000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228160000 +0000" stop="20261228163000 +0000">
-    <title lang="en">Mysteries Of Armenia</title>
-    <desc lang="en">Stepan Zakaryan's TV broadcast is dedicated to shedding light on controversial issues.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362806_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228163000 +0000" stop="20261228170000 +0000">
-    <title lang="en">Life in a Palm</title>
-    <desc lang="en">Focusing on a person's emotions and feelings.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362857_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228170000 +0000" stop="20261228174000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228174000 +0000" stop="20261228181000 +0000">
-    <title lang="en">Name that Tune</title>
-    <desc lang="en">Entertaining musical program. Watch famous singers, actors and public figures play the game.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362868_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228181000 +0000" stop="20261228185000 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228185000 +0000" stop="20261228190000 +0000">
-    <title lang="en">The First on Economics</title>
-    <desc lang="en">Presenting the developments of the economic field during the day from Armenia and the whole world.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362427_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228190000 +0000" stop="20261228193000 +0000">
-    <title lang="en">Armenians</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362447_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228193000 +0000" stop="20261228202000 +0000">
-    <title lang="en">The Devotees</title>
-    <desc lang="en">Dedicated to the Artsakh liberation war and its heroes.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362766_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228202000 +0000" stop="20261228210000 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228210000 +0000" stop="20261228214000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228214000 +0000" stop="20261228223500 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228223500 +0000" stop="20261228233500 +0000">
-    <title lang="en">A Week in Church Life</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362452_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261228233500 +0000" stop="20261229001500 +0000">
-    <title lang="en">Canticle Of Canticles</title>
-    <desc lang="en">Focusing on the Armenian song from medieval canticles to bard songs of the late 1980s.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362800_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229001500 +0000" stop="20261229010000 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229010000 +0000" stop="20261229022000 +0000">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p809747_b_h8_al.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVMA</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>18+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>18+</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261229022000 +0000" stop="20261229024000 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229024000 +0000" stop="20261229031500 +0000">
-    <title lang="en">The Devotees</title>
-    <desc lang="en">Dedicated to the Artsakh liberation war and its heroes.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362766_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229031500 +0000" stop="20261229034500 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229034500 +0000" stop="20261229041500 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229041500 +0000" stop="20261229043000 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261229043000 +0000" stop="20261229050000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229050000 +0000" stop="20261229053000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229053000 +0000" stop="20261229074500 +0000">
-    <title lang="en">Early In The Morning</title>
-    <desc lang="en">Early in the Morning with hosts Erik Antaranyan, Tina Khachatryan, Arman Margaryan and Hermine Stepanyan will start every working day with a traditional Good Morning.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362382_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229074500 +0000" stop="20261229082500 +0000">
-    <title lang="en">Special Division</title>
-    <desc lang="en">The creative team of the Special Division has created characters of skilled police officers, for whom their work is not just a job but a calling by the God.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362388_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229082500 +0000" stop="20261229090000 +0000">
-    <title lang="en">The Devotees</title>
-    <desc lang="en">Dedicated to the Artsakh liberation war and its heroes.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362766_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229090000 +0000" stop="20261229091500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229091500 +0000" stop="20261229095000 +0000">
-    <title lang="en">A Week in Church Life</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362452_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229095000 +0000" stop="20261229103000 +0000">
-    <title lang="en">Armenian Traces</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362457_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229103000 +0000" stop="20261229110000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229110000 +0000" stop="20261229113000 +0000">
-    <title lang="en">Mysteries Of Armenia</title>
-    <desc lang="en">Stepan Zakaryan's TV broadcast is dedicated to shedding light on controversial issues.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362806_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229113000 +0000" stop="20261229120000 +0000">
-    <title lang="en">Armenian Library</title>
-    <desc lang="en">Hear poems and prose pieces in a cozy, friendly atmosphere that helps to avoid an excessive pathos.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362811_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229120000 +0000" stop="20261229121500 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261229121500 +0000" stop="20261229130000 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229130000 +0000" stop="20261229132500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229132500 +0000" stop="20261229142000 +0000">
-    <title lang="en">Benefis</title>
-    <desc lang="en">Presenting their best performances and interesting facts about the lives and creative paths of the most famous Armenian singers; every time an artist will present his top songs.</desc>
-    <date>2009</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p339190_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229142000 +0000" stop="20261229145000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229145000 +0000" stop="20261229151500 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229151500 +0000" stop="20261229170000 +0000">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p809747_b_h8_al.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVMA</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>18+</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>18+</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261229170000 +0000" stop="20261229174000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229174000 +0000" stop="20261229183000 +0000">
-    <title lang="en">Special Division</title>
-    <desc lang="en">The creative team of the Special Division has created characters of skilled police officers, for whom their work is not just a job but a calling by the God.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362388_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229183000 +0000" stop="20261229184000 +0000">
-    <title lang="en">The First on Economics</title>
-    <desc lang="en">Presenting the developments of the economic field during the day from Armenia and the whole world.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362427_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229184000 +0000" stop="20261229191000 +0000">
-    <title lang="en">On the Roads of Armenia</title>
-    <desc lang="en">This is a TV lesson that attracts the audience’s attention to the material and spiritual treasures of our country and forms thoughtful attitude towards national cultural values.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362753_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229191000 +0000" stop="20261229193000 +0000">
-    <title lang="en">Armenian Traces</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362457_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229193000 +0000" stop="20261229200000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229200000 +0000" stop="20261229203000 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229203000 +0000" stop="20261229211000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229211000 +0000" stop="20261229215000 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261229215000 +0000" stop="20261230001500 +0000">
-    <title lang="en">TV Theatre</title>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9739882_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230001500 +0000" stop="20261230012500 +0000">
-    <title lang="en">Benefis</title>
-    <desc lang="en">Presenting their best performances and interesting facts about the lives and creative paths of the most famous Armenian singers; every time an artist will present his top songs.</desc>
-    <date>2009</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p339190_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230012500 +0000" stop="20261230020500 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230020500 +0000" stop="20261230023000 +0000">
-    <title lang="en">Mysteries Of Armenia</title>
-    <desc lang="en">Stepan Zakaryan's TV broadcast is dedicated to shedding light on controversial issues.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362806_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230023000 +0000" stop="20261230023500 +0000">
-    <title lang="en">Armenian Library</title>
-    <desc lang="en">Hear poems and prose pieces in a cozy, friendly atmosphere that helps to avoid an excessive pathos.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362811_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230023500 +0000" stop="20261230025500 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230025500 +0000" stop="20261230032000 +0000">
-    <title lang="en">On the Roads of Armenia</title>
-    <desc lang="en">This is a TV lesson that attracts the audience’s attention to the material and spiritual treasures of our country and forms thoughtful attitude towards national cultural values.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362753_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230032000 +0000" stop="20261230034500 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230034500 +0000" stop="20261230041500 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230041500 +0000" stop="20261230043000 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230053000 +0000" stop="20261230074500 +0000">
-    <title lang="en">Early In The Morning</title>
-    <desc lang="en">Early in the Morning with hosts Erik Antaranyan, Tina Khachatryan, Arman Margaryan and Hermine Stepanyan will start every working day with a traditional Good Morning.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362382_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230074500 +0000" stop="20261230083000 +0000">
-    <title lang="en">Special Division</title>
-    <desc lang="en">The creative team of the Special Division has created characters of skilled police officers, for whom their work is not just a job but a calling by the God.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362388_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230083000 +0000" stop="20261230090000 +0000">
-    <title lang="en">Mysteries Of Armenia</title>
-    <desc lang="en">Stepan Zakaryan's TV broadcast is dedicated to shedding light on controversial issues.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362806_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230090000 +0000" stop="20261230091500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230091500 +0000" stop="20261230094000 +0000">
-    <title lang="en">Cultural Poster</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362443_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230094000 +0000" stop="20261230101000 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230101000 +0000" stop="20261230104000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230104000 +0000" stop="20261230111000 +0000">
-    <title lang="en">Closed Curtain</title>
-    <desc lang="en">Program focuses on theatre-based talks, aimed at examination and discussion of relations between the theatre and an individual.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362764_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230111000 +0000" stop="20261230114000 +0000">
-    <title lang="en">The Inexplicable</title>
-    <desc lang="en">Program discusses the issues that arise with confusion about paranormal phenomena that occur in nature and society.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362835_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230114000 +0000" stop="20261230120000 +0000">
-    <title lang="en">Documentary Film</title>
-    <date>1999</date>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p654766_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230120000 +0000" stop="20261230121500 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261230121500 +0000" stop="20261230130000 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230130000 +0000" stop="20261230132500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230132500 +0000" stop="20261230141000 +0000">
-    <title lang="en">Almighty Singer</title>
-    <desc lang="en">New project entitled Almighty Singer will reveal new names.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362836_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230141000 +0000" stop="20261230145000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230145000 +0000" stop="20261230152000 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230152000 +0000" stop="20261230170000 +0000">
-    <title lang="en">TV Theatre</title>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9739882_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230170000 +0000" stop="20261230174000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230174000 +0000" stop="20261230183000 +0000">
-    <title lang="en">Special Division</title>
-    <desc lang="en">The creative team of the Special Division has created characters of skilled police officers, for whom their work is not just a job but a calling by the God.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362388_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230183000 +0000" stop="20261230184000 +0000">
-    <title lang="en">The First on Economics</title>
-    <desc lang="en">Presenting the developments of the economic field during the day from Armenia and the whole world.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362427_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230184000 +0000" stop="20261230190500 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230190500 +0000" stop="20261230193000 +0000">
-    <title lang="en">Closed Curtain</title>
-    <desc lang="en">Program focuses on theatre-based talks, aimed at examination and discussion of relations between the theatre and an individual.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362764_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230193000 +0000" stop="20261230200000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230200000 +0000" stop="20261230203000 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230203000 +0000" stop="20261230211000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230211000 +0000" stop="20261230213000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230213000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Documentary Film</title>
-    <date>1999</date>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p654766_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230220000 +0000" stop="20261230234000 +0000">
-    <title lang="en">TV Theatre</title>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9739882_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261230234000 +0000" stop="20261231000500 +0000">
-    <title lang="en">Cultural Poster</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362443_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231000500 +0000" stop="20261231003000 +0000">
-    <title lang="en">The Inexplicable</title>
-    <desc lang="en">Program discusses the issues that arise with confusion about paranormal phenomena that occur in nature and society.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362835_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231003000 +0000" stop="20261231010000 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231010000 +0000" stop="20261231014500 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231014500 +0000" stop="20261231022500 +0000">
-    <title lang="en">Almighty Singer</title>
-    <desc lang="en">New project entitled Almighty Singer will reveal new names.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362836_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231022500 +0000" stop="20261231030000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231030000 +0000" stop="20261231033000 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231033000 +0000" stop="20261231041500 +0000">
-    <title lang="en">Cartoon</title>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10331834_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231041500 +0000" stop="20261231043000 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261231043000 +0000" stop="20261231050000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231050000 +0000" stop="20261231053000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231053000 +0000" stop="20261231074500 +0000">
-    <title lang="en">Early In The Morning</title>
-    <desc lang="en">Early in the Morning with hosts Erik Antaranyan, Tina Khachatryan, Arman Margaryan and Hermine Stepanyan will start every working day with a traditional Good Morning.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362382_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231074500 +0000" stop="20261231083000 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231083000 +0000" stop="20261231090000 +0000">
-    <title lang="en">Closed Curtain</title>
-    <desc lang="en">Program focuses on theatre-based talks, aimed at examination and discussion of relations between the theatre and an individual.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362764_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231090000 +0000" stop="20261231091500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231091500 +0000" stop="20261231095500 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231095500 +0000" stop="20261231103000 +0000">
-    <title lang="en">An Armenian's Power</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362436_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231103000 +0000" stop="20261231110000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231110000 +0000" stop="20261231113000 +0000">
-    <title lang="en">Matenadaran: The Secrets Hidden Behind Manuscripts</title>
-    <desc lang="en">About the creation and survival of the most ancient Armenian manuscripts and books kept in the repository of manuscripts.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362840_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231113000 +0000" stop="20261231114000 +0000">
-    <title lang="en">Art Studio</title>
-    <date>2010</date>
-    <category lang="en">Art</category>
-    <icon src="http://dtil.tmsimg.com/assets/p8010227_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231114000 +0000" stop="20261231120000 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231120000 +0000" stop="20261231121500 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20261231121500 +0000" stop="20261231130000 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231130000 +0000" stop="20261231132500 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231132500 +0000" stop="20261231135000 +0000">
-    <title lang="en">Victory Makers</title>
-    <desc lang="en">About outstanding representatives of Armenian sports - Albert Azaryan, Arthur Alexanyan, Mihran Harutyunyan, Tigran Petrosyan, Harutyun Merdinyan, Arsen Julfalakjan, Ashot Danielyan, Armen Nazaryan, Roman Amoyan, Stepan Sargsyan and many others.</desc>
-    <date>2017</date>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362795_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231135000 +0000" stop="20261231143000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231143000 +0000" stop="20261231170000 +0000">
-    <title lang="en">TV Theatre</title>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9739882_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231170000 +0000" stop="20261231174000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231174000 +0000" stop="20261231183000 +0000">
-    <title lang="en">Special Division</title>
-    <desc lang="en">The creative team of the Special Division has created characters of skilled police officers, for whom their work is not just a job but a calling by the God.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362388_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231183000 +0000" stop="20261231184000 +0000">
-    <title lang="en">The First on Economics</title>
-    <desc lang="en">Presenting the developments of the economic field during the day from Armenia and the whole world.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362427_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231184000 +0000" stop="20261231191000 +0000">
-    <title lang="en">The Cities of the World</title>
-    <date>2002</date>
-    <category lang="en">Travel</category>
-    <icon src="http://dtil.tmsimg.com/assets/p940894_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231191000 +0000" stop="20261231193000 +0000">
-    <title lang="en">An Armenian's Power</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362436_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231193000 +0000" stop="20261231200000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231200000 +0000" stop="20261231203000 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231203000 +0000" stop="20261231211000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231211000 +0000" stop="20261231214000 +0000">
-    <title lang="en">Victory Makers</title>
-    <desc lang="en">About outstanding representatives of Armenian sports - Albert Azaryan, Arthur Alexanyan, Mihran Harutyunyan, Tigran Petrosyan, Harutyun Merdinyan, Arsen Julfalakjan, Ashot Danielyan, Armen Nazaryan, Roman Amoyan, Stepan Sargsyan and many others.</desc>
-    <date>2017</date>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362795_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231214000 +0000" stop="20261231235000 +0000">
-    <title lang="en">TV Theatre</title>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p9739882_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20261231235000 +0000" stop="20270101001000 +0000">
-    <title lang="en">Armenian Library</title>
-    <desc lang="en">Hear poems and prose pieces in a cozy, friendly atmosphere that helps to avoid an excessive pathos.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362811_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101001000 +0000" stop="20270101005500 +0000">
-    <title lang="en">General</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362410_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101005500 +0000" stop="20270101012000 +0000">
-    <title lang="en">Matenadaran: The Secrets Hidden Behind Manuscripts</title>
-    <desc lang="en">About the creation and survival of the most ancient Armenian manuscripts and books kept in the repository of manuscripts.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362840_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101012000 +0000" stop="20270101020500 +0000">
-    <title lang="en">Ambulance 3D</title>
-    <desc lang="en">Presenting different scenarios about the work of the ambulance service. Revealing the difficult sides of ambulance workers and their selfless behavior.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362407_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101020500 +0000" stop="20270101023000 +0000">
-    <title lang="en">Art Studio</title>
-    <date>2010</date>
-    <category lang="en">Art</category>
-    <icon src="http://dtil.tmsimg.com/assets/p8010227_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101023000 +0000" stop="20270101030000 +0000">
-    <title lang="en">Life Goes On</title>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362394_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101030000 +0000" stop="20270101032500 +0000">
-    <title lang="en">The Cities of the World</title>
-    <date>2002</date>
-    <category lang="en">Travel</category>
-    <icon src="http://dtil.tmsimg.com/assets/p940894_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101032500 +0000" stop="20270101035500 +0000">
-    <title lang="en">Quotation Marks</title>
-    <desc lang="en">The TV program authored by Arthur Bakhtamyan will open all the quotation marks and will get answers revealing the guests from the previously closed sides.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362375_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101035500 +0000" stop="20270101041500 +0000">
-    <title lang="en">Cartoon</title>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10331834_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101041500 +0000" stop="20270101043000 +0000">
-    <title lang="en">Children's Bible</title>
-    <date>1999</date>
-    <category lang="en">Children</category>
-    <category lang="en">Religious</category>
-    <icon src="http://dtil.tmsimg.com/assets/p620661_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVY</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>C</value>
-    </rating>
-  </programme>
-  <programme channel="H1 Sat" start="20270101043000 +0000" stop="20270101050000 +0000">
-    <title lang="en">Let's Cook Together</title>
-    <desc lang="en">Presenting detailed and improv cooking and baking recipes, as well as improvised national dishes.</desc>
-    <date>2017</date>
-    <category lang="en">Cooking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362377_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101050000 +0000" stop="20270101053000 +0000">
-    <title lang="en">Agenda</title>
-    <desc lang="en">Agenda is the main news program of the First Channel, focusing on most important, urgent and interesting events.</desc>
-    <date>2017</date>
-    <category lang="en">News</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362353_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="H1 Sat" start="20270101053000 +0000" stop="20270101075500 +0000">
-    <title lang="en">Early In The Morning</title>
-    <desc lang="en">Early in the Morning with hosts Erik Antaranyan, Tina Khachatryan, Arman Margaryan and Hermine Stepanyan will start every working day with a traditional Good Morning.</desc>
-    <date>2017</date>
-    <category lang="en">Community</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14362382_b_h8_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
+  <programme channel="H1 Sat" start="20261228050000 +0000" stop="20261228080000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261228080000 +0000" stop="20261228110000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261228110000 +0000" stop="20261228140000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261228140000 +0000" stop="20261228170000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/2/15175233.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261228170000 +0000" stop="20261228200000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261228200000 +0000" stop="20261228230000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261228230000 +0000" stop="20261229050000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261229050000 +0000" stop="20261229080000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/15181361.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261229080000 +0000" stop="20261229110000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/15181361.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261229110000 +0000" stop="20261229140000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261229140000 +0000" stop="20261229170000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261229170000 +0000" stop="20261229200000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261229200000 +0000" stop="20261229230000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261229230000 +0000" stop="20261230050000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/2/15175233.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261230050000 +0000" stop="20261230080000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/2/15175233.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261230080000 +0000" stop="20261230110000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261230110000 +0000" stop="20261230140000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/15181361.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261230140000 +0000" stop="20261230170000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261230170000 +0000" stop="20261230200000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261230200000 +0000" stop="20261230230000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261230230000 +0000" stop="20261231050000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/2/15175233.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261231050000 +0000" stop="20261231080000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261231080000 +0000" stop="20261231110000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/15181361.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261231110000 +0000" stop="20261231140000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/9/15183957.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261231140000 +0000" stop="20261231170000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/15181361.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261231170000 +0000" stop="20261231200000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261231200000 +0000" stop="20261231230000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/3/15181354.jpg" />
+  </programme>
+  <programme channel="H1 Sat" start="20261231230000 +0000" stop="20270101050000 +0000">
+    <title lang="fr">La première chaîne généraliste publique d'Arménie</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/2/15175233.jpg" />
   </programme>
   <programme start="20261229000600 +0000" stop="20261229003400 +0000" channel="Bold &amp; Beautiful">
     <title lang="en">The Bold And The Beautiful</title>
@@ -35359,142 +34242,35 @@
     <title lang="lt">Amžinas miestas</title>
     <desc lang="lt">Pažintinė kelionė po Romos bažnyčias ir muziejus. Ved. Donatas Puslys.</desc>
   </programme>
-  <programme start="20270103221000 +0100" stop="20270103233500 +0100" channel="LRT Lituanica">
+  <programme start="20270103221000 +0100" stop="20270103231000 +0100" channel="LRT Lituanica">
     <title lang="lt">Koncertas „Hiperbolės“ legendos grįžta garsiai“</title>
     <desc lang="lt">Dalyvauja legendinės grupės nariai bei svečiai. 2025 m.</desc>
   </programme>
-  <programme start="20270103233500 +0100" stop="20270104000000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Dviračio savaitė</title>
-    <desc lang="lt">Humoristinė aktualijų programa. Ved. Augustinas Gricius.</desc>
+  <programme start="20270103231000 +0100" stop="20270104021000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104000000 +0100" stop="20270104002500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Langas į valdžią</title>
-    <desc lang="lt">Aktualijų programa. Ved. Rita Miliūtė.</desc>
+  <programme start="20270104021000 +0100" stop="20270104051000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104002500 +0100" stop="20270104005500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Pasienis (subtitruota)</title>
-    <desc lang="lt">Dokumentinė programa. Ved. Timūras Augucevičius.</desc>
+  <programme start="20270104051000 +0100" stop="20270104081000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104005500 +0100" stop="20270104014500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Istorijos detektyvai (subtitruota)</title>
-    <desc lang="lt">Istorinė publicistika. Ved. Virginijus Savukynas.</desc>
+  <programme start="20270104081000 +0100" stop="20270104111000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104014500 +0100" stop="20270104024000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Vakare su Audrium Giržadu</title>
-    <desc lang="lt">Pramoginė pokalbių programa.</desc>
+  <programme start="20270104111000 +0100" stop="20270104141000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104024000 +0100" stop="20270104033000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Išmaniosios vaizdo klastotės. Tamsioji interneto pusė</title>
-    <desc lang="lt">Dokumentinis filmas. 2024 m. Rež. Osvaldas Bručas. Lietuva.</desc>
+  <programme start="20270104141000 +0100" stop="20270104171000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104033000 +0100" stop="20270104043000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Vilnius Jazz 2025</title>
-    <desc lang="lt">Dominique Pifarély – François Couturier (Prancūzija).</desc>
+  <programme start="20270104171000 +0100" stop="20270104201000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104043000 +0100" stop="20270104045200 +0100" channel="LRT Lituanica">
-    <title lang="lt">Panorama</title>
+  <programme start="20270104201000 +0100" stop="20270104231000 +0100" channel="LRT Lituanica">
+    <title lang="en">No information</title>
   </programme>
-  <programme start="20270104045200 +0100" stop="20270104050000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Sportas. Orai</title>
-  </programme>
-  <programme start="20270104050000 +0100" stop="20270104050200 +0100" channel="LRT Lituanica">
-    <title lang="lt">Lietuvos Respublikos himnas</title>
-  </programme>
-  <programme start="20270104050200 +0100" stop="20270104080000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Labas rytas, Lietuva</title>
-  </programme>
-  <programme start="20270104080000 +0100" stop="20270104082500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Pasienis (subtitruota)</title>
-    <desc lang="lt">Dokumentinė programa. Ved. Timūras Augucevičius.</desc>
-  </programme>
-  <programme start="20270104082500 +0100" stop="20270104092000 +0100" channel="LRT Lituanica">
-    <title lang="lt">1 000 pasaulio stebuklų (subtitruota)</title>
-    <desc lang="lt">Kelionių dokumentika.</desc>
-  </programme>
-  <programme start="20270104092000 +0100" stop="20270104094500 +0100" channel="LRT Lituanica">
-    <title lang="lt">7 Kauno dienos</title>
-    <desc lang="lt">Aktualijų programa.</desc>
-  </programme>
-  <programme start="20270104094500 +0100" stop="20270104101000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Išaušus dienai X (subtitruota)</title>
-    <desc lang="lt">Programa, skirta pilietinei gynybai ir pasiruošimui ekstremaliosioms situacijoms. Ved. Mantas Vilimas.</desc>
-  </programme>
-  <programme start="20270104101000 +0100" stop="20270104110500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Išmaniosios vaizdo klastotės. Tamsioji interneto pusė</title>
-    <desc lang="lt">Dokumentinis filmas. 2024 m. Rež. Osvaldas Bručas. Lietuva.</desc>
-  </programme>
-  <programme start="20270104110500 +0100" stop="20270104113000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Atgyjančios sodybos</title>
-    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
-  </programme>
-  <programme start="20270104113000 +0100" stop="20270104120000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Atgyjančios sodybos</title>
-    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
-  </programme>
-  <programme start="20270104120000 +0100" stop="20270104120500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Vizionieriai</title>
-    <desc lang="lt">Anastasia Sosunova.</desc>
-  </programme>
-  <programme start="20270104120500 +0100" stop="20270104123000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Spėk ir atspėk</title>
-    <desc lang="lt">Pramoginis žaidimas. Ved. Žygimantas Gečas.</desc>
-  </programme>
-  <programme start="20270104123000 +0100" stop="20270104130000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Kas ir kodėl?</title>
-    <desc lang="lt">Intelektinė viktorina. Ved. Darius Jurgelevičius.</desc>
-  </programme>
-  <programme start="20270104130000 +0100" stop="20270104153000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Laba diena, Lietuva</title>
-  </programme>
-  <programme start="20270104153000 +0100" stop="20270104155500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Pasienis (subtitruota)</title>
-    <desc lang="lt">Dokumentinė programa. Ved. Timūras Augucevičius.</desc>
-  </programme>
-  <programme start="20270104155500 +0100" stop="20270104163000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Kultūros diena</title>
-    <desc lang="lt">Kultūros įvykių žurnalas.</desc>
-  </programme>
-  <programme start="20270104163000 +0100" stop="20270104170000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Spėk ir atspėk</title>
-    <desc lang="lt">Pramoginis žaidimas. Ved. Žygimantas Gečas.</desc>
-  </programme>
-  <programme start="20270104170000 +0100" stop="20270104173000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Kas ir kodėl?</title>
-    <desc lang="lt">Intelektinė viktorina. Ved. Darius Jurgelevičius.</desc>
-  </programme>
-  <programme start="20270104173000 +0100" stop="20270104183000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Svarbi valanda</title>
-  </programme>
-  <programme start="20270104183000 +0100" stop="20270104193000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Daiktų istorijos (subtitruota)</title>
-    <desc lang="lt">Istorinė publicistika. Ved. Saulius Pilinkus.</desc>
-  </programme>
-  <programme start="20270104193000 +0100" stop="20270104200000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Panorama</title>
-  </programme>
-  <programme start="20270104200000 +0100" stop="20270104202000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Dienos tema</title>
-  </programme>
-  <programme start="20270104202000 +0100" stop="20270104203000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Sportas. Orai</title>
-  </programme>
-  <programme start="20270104203000 +0100" stop="20270104212500 +0100" channel="LRT Lituanica">
-    <title lang="lt">LRT forumas</title>
-    <desc lang="lt">Diskusijų programa. Ved. Edmundas Jakilaitis.</desc>
-  </programme>
-  <programme start="20270104212500 +0100" stop="20270104221500 +0100" channel="LRT Lituanica">
-    <title lang="lt">Išmaniosios vaizdo klastotės. Tamsioji interneto pusė</title>
-    <desc lang="lt">Dokumentinis filmas. 2024 m. Rež. Osvaldas Bručas. Lietuva.</desc>
-  </programme>
-  <programme start="20270104221500 +0100" stop="20270104224000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Atgyjančios sodybos</title>
-    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
-  </programme>
-  <programme start="20270104224000 +0100" stop="20270104234000 +0100" channel="LRT Lituanica">
-    <title lang="lt">Atgyjančios sodybos</title>
-    <desc lang="lt">Gyvenimo būdo programa. Ved. Monika Grundhauser.</desc>
-  </programme>
-  <programme start="20270104234000 +0100" stop="20270105000000 +0100" channel="LRT Lituanica">
+  <programme start="20270104231000 +0100" stop="20270105000000 +0100" channel="LRT Lituanica">
     <title lang="en">No information</title>
   </programme>
   <programme channel="MBC Korea HLAT" start="20261229001000 +0900" stop="20261229003000 +0900">
@@ -53728,42 +52504,42 @@
   </programme>
   <programme start="20261228060000 +0000" stop="20261228150500 +0000" channel="RTP Mundo">
     <title lang="en">Bom Dia Portugal</title>
-    <desc lang="en">E porque u00e9 de manhu00e3 que comeu00e7a o dia, entu00e3o inicie-o na nossa companhia!</desc>
+    <desc lang="en">E porque é de manhã que começa o dia, então inicie-o na nossa companhia!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261228150500 +0000" stop="20261228154100 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261228154100 +0000" stop="20261228173200 +0000" channel="RTP Mundo">
-    <title lang="en">Negu00f3cio Fechado</title>
+    <title lang="en">Negócio Fechado</title>
     <desc lang="en">Especial Natal.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261228173200 +0000" stop="20261228234300 +0000" channel="RTP Mundo">
     <title lang="en">Portugal em Rede</title>
-    <desc lang="en">Programa de informau00e7u00e3o centrado no pau00eds e nas regiu00f5es, com Sandra Fernandes Pereira.</desc>
+    <desc lang="en">Programa de informação centrado no país e nas regiões, com Sandra Fernandes Pereira.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261228234300 +0000" stop="20261228235700 +0000" channel="RTP Mundo">
     <title lang="en">Hora de Agir</title>
-    <desc lang="en">Au00e7u00e3o Climu00e1tica em Angola.</desc>
+    <desc lang="en">Ação Climática em Angola.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261228235700 +0000" stop="20261229010000 +0000" channel="RTP Mundo">
     <title lang="en">24 Horas</title>
-    <desc lang="en">Ou00a0essencial da informau00e7u00e3o u00e0 meia-noite e as primeiras pu00e1ginas dos jornais com anu00e1lise em antena.</desc>
+    <desc lang="en">O essencial da informação à meia-noite e as primeiras páginas dos jornais com análise em antena.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229010000 +0000" stop="20261229024200 +0000" channel="RTP Mundo">
-    <title lang="en">Notu00edcias do Atlu00e2ntico</title>
-    <desc lang="en">A aproximau00e7u00e3o da diu00e1spora com origem nas regiu00f5es autu00f3nomas dos Au00e7ores e da Madeira, com os assuntos que marcam a atualidade destas ilhas.</desc>
+    <title lang="en">Notícias do Atlântico</title>
+    <desc lang="en">A aproximação da diáspora com origem nas regiões autónomas dos Açores e da Madeira, com os assuntos que marcam a atualidade destas ilhas.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229024200 +0000" stop="20261229031900 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229031900 +0000" stop="20261229042200 +0000" channel="RTP Mundo">
@@ -53773,67 +52549,67 @@
   </programme>
   <programme start="20261229042200 +0000" stop="20261229054600 +0000" channel="RTP Mundo">
     <title lang="en">Sociedade Civil</title>
-    <desc lang="en">Oru00e7amento 2027.</desc>
+    <desc lang="en">Orçamento 2027.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229054600 +0000" stop="20261229060000 +0000" channel="RTP Mundo">
     <title lang="en">Hora de Agir</title>
-    <desc lang="en">Au00e7u00e3o Climu00e1tica em Angola.</desc>
+    <desc lang="en">Ação Climática em Angola.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229060000 +0000" stop="20261229100000 +0000" channel="RTP Mundo">
     <title lang="en">Bom Dia Portugal</title>
-    <desc lang="en">E porque u00e9 de manhu00e3 que comeu00e7a o dia, entu00e3o inicie-o na nossa companhia!</desc>
+    <desc lang="en">E porque é de manhã que começa o dia, então inicie-o na nossa companhia!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229100000 +0000" stop="20261229125800 +0000" channel="RTP Mundo">
-    <title lang="en">Prau00e7a da Alegria</title>
-    <desc lang="en">Otimismo, entusiasmo e muita energia nas manhu00e3s de Portugal!</desc>
+    <title lang="en">Praça da Alegria</title>
+    <desc lang="en">Otimismo, entusiasmo e muita energia nas manhãs de Portugal!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229125800 +0000" stop="20261229142700 +0000" channel="RTP Mundo">
     <title lang="en">Jornal da Tarde</title>
-    <desc lang="en">Assim que a tarde comeu00e7a, ju00e1 temos para si as notu00edcias do dia.</desc>
+    <desc lang="en">Assim que a tarde começa, já temos para si as notícias do dia.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229142700 +0000" stop="20261229150100 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229150100 +0000" stop="20261229153700 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229153700 +0000" stop="20261229163400 +0000" channel="RTP Mundo">
-    <title lang="en">Negu00f3cio Fechado</title>
+    <title lang="en">Negócio Fechado</title>
     <desc lang="en">Especial Natal.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229163400 +0000" stop="20261229173000 +0000" channel="RTP Mundo">
     <title lang="en">Agarra-me Se Puderes</title>
-    <desc lang="en">O novo concurso da RTP com apresentau00e7u00e3o de Josu00e9 Pedro Vasconcelos.</desc>
+    <desc lang="en">O novo concurso da RTP com apresentação de José Pedro Vasconcelos.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229173000 +0000" stop="20261229185400 +0000" channel="RTP Mundo">
     <title lang="en">Portugal em Rede</title>
-    <desc lang="en">Programa de informau00e7u00e3o centrado no pau00eds e nas regiu00f5es, com Sandra Fernandes Pereira.</desc>
+    <desc lang="en">Programa de informação centrado no país e nas regiões, com Sandra Fernandes Pereira.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229185400 +0000" stop="20261229190700 +0000" channel="RTP Mundo">
     <title lang="en">Terra 4.0</title>
-    <desc lang="en">O Terra 4.0 u00e9 um programa sobre o mundo rural, empreendedorismo e inovau00e7u00e3o que du00e1 a conhecer jovens agricultores e jovens empresu00e1rios rurais a atuar em territu00f3rio nacional.</desc>
+    <desc lang="en">O Terra 4.0 é um programa sobre o mundo rural, empreendedorismo e inovação que dá a conhecer jovens agricultores e jovens empresários rurais a atuar em território nacional.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229190700 +0000" stop="20261229195800 +0000" channel="RTP Mundo">
-    <title lang="en">O Preu00e7o Certo</title>
+    <title lang="en">O Preço Certo</title>
     <desc lang="en">No.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229195800 +0000" stop="20261229210100 +0000" channel="RTP Mundo">
     <title lang="en">Telejornal</title>
-    <desc lang="en">A mais rigorosa seleu00e7u00e3o de notu00edcias, todos os dias u00e0s 20h00.</desc>
+    <desc lang="en">A mais rigorosa seleção de notícias, todos os dias às 20h00.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229210100 +0000" stop="20261229215400 +0000" channel="RTP Mundo">
@@ -53843,42 +52619,42 @@
   </programme>
   <programme start="20261229215400 +0000" stop="20261229224100 +0000" channel="RTP Mundo">
     <title lang="en">Programa Cautelar</title>
-    <desc lang="en">Tatanka, Su00edlvia Rizzo, Hugo Van Der Ding, Mariana Cabral.</desc>
+    <desc lang="en">Tatanka, Sílvia Rizzo, Hugo Van Der Ding, Mariana Cabral.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229224100 +0000" stop="20261229232900 +0000" channel="RTP Mundo">
     <title lang="en">15 Segundos de Fama</title>
-    <desc lang="en">Tendu00eancias e aos fenu00f3menos da cultura pop, com a moderau00e7u00e3o de Tiago Ribeiro.</desc>
+    <desc lang="en">Tendências e aos fenómenos da cultura pop, com a moderação de Tiago Ribeiro.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229232900 +0000" stop="20261229234000 +0000" channel="RTP Mundo">
     <title lang="en">Enter - Tecnologia Para Todos</title>
-    <desc lang="en">Su00e9rgio Magno apresenta-nos reportagens com o melhor da tecnologia em Portugal e no Mundo.</desc>
+    <desc lang="en">Sérgio Magno apresenta-nos reportagens com o melhor da tecnologia em Portugal e no Mundo.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229234000 +0000" stop="20261229235700 +0000" channel="RTP Mundo">
-    <title lang="en">Esta Lu00edngua Que Nos Une - Compacto</title>
-    <desc lang="en">Compacto da semana de Esta Lu00edngua Que Nos Une, com Marco Neves.</desc>
+    <title lang="en">Esta Língua Que Nos Une - Compacto</title>
+    <desc lang="en">Compacto da semana de Esta Língua Que Nos Une, com Marco Neves.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229235700 +0000" stop="20261230010000 +0000" channel="RTP Mundo">
     <title lang="en">24 Horas</title>
-    <desc lang="en">Ou00a0essencial da informau00e7u00e3o u00e0 meia-noite e as primeiras pu00e1ginas dos jornais com anu00e1lise em antena.</desc>
+    <desc lang="en">O essencial da informação à meia-noite e as primeiras páginas dos jornais com análise em antena.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230010000 +0000" stop="20261230020200 +0000" channel="RTP Mundo">
-    <title lang="en">Notu00edcias do Atlu00e2ntico</title>
-    <desc lang="en">A aproximau00e7u00e3o da diu00e1spora com origem nas regiu00f5es autu00f3nomas dos Au00e7ores e da Madeira, com os assuntos que marcam a atualidade destas ilhas.</desc>
+    <title lang="en">Notícias do Atlântico</title>
+    <desc lang="en">A aproximação da diáspora com origem nas regiões autónomas dos Açores e da Madeira, com os assuntos que marcam a atualidade destas ilhas.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230020200 +0000" stop="20261230023600 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230023600 +0000" stop="20261230031200 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230031200 +0000" stop="20261230040500 +0000" channel="RTP Mundo">
@@ -53887,8 +52663,8 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261230040500 +0000" stop="20261230042900 +0000" channel="RTP Mundo">
-    <title lang="en">Esta Lu00edngua Que Nos Une - Compacto</title>
-    <desc lang="en">Compacto da semana de Esta Lu00edngua Que Nos Une, com Marco Neves.</desc>
+    <title lang="en">Esta Língua Que Nos Une - Compacto</title>
+    <desc lang="en">Compacto da semana de Esta Língua Que Nos Une, com Marco Neves.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230042900 +0000" stop="20261230052900 +0000" channel="RTP Mundo">
@@ -53897,58 +52673,58 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261230052900 +0000" stop="20261230060000 +0000" channel="RTP Mundo">
-    <title lang="en">Fau00e7a Chuva Fau00e7a Sol</title>
-    <desc lang="en">10.u00aa temporada do programa que nos abre horizontes para uma nova visu00e3o do mundo rural e da economia de futuro.</desc>
+    <title lang="en">Faça Chuva Faça Sol</title>
+    <desc lang="en">10.ª temporada do programa que nos abre horizontes para uma nova visão do mundo rural e da economia de futuro.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230060000 +0000" stop="20261230100000 +0000" channel="RTP Mundo">
     <title lang="en">Bom Dia Portugal</title>
-    <desc lang="en">E porque u00e9 de manhu00e3 que comeu00e7a o dia, entu00e3o inicie-o na nossa companhia!</desc>
+    <desc lang="en">E porque é de manhã que começa o dia, então inicie-o na nossa companhia!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230100000 +0000" stop="20261230125800 +0000" channel="RTP Mundo">
-    <title lang="en">Prau00e7a da Alegria</title>
-    <desc lang="en">Otimismo, entusiasmo e muita energia nas manhu00e3s de Portugal!</desc>
+    <title lang="en">Praça da Alegria</title>
+    <desc lang="en">Otimismo, entusiasmo e muita energia nas manhãs de Portugal!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230125800 +0000" stop="20261230142500 +0000" channel="RTP Mundo">
     <title lang="en">Jornal da Tarde</title>
-    <desc lang="en">Assim que a tarde comeu00e7a, ju00e1 temos para si as notu00edcias do dia.</desc>
+    <desc lang="en">Assim que a tarde começa, já temos para si as notícias do dia.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230142500 +0000" stop="20261230151400 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230151400 +0000" stop="20261230155300 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230155300 +0000" stop="20261230164700 +0000" channel="RTP Mundo">
-    <title lang="en">Negu00f3cio Fechado</title>
+    <title lang="en">Negócio Fechado</title>
     <desc lang="en">Especial Natal.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230164700 +0000" stop="20261230173800 +0000" channel="RTP Mundo">
     <title lang="en">Agarra-me Se Puderes</title>
-    <desc lang="en">O novo concurso da RTP com apresentau00e7u00e3o de Josu00e9 Pedro Vasconcelos.</desc>
+    <desc lang="en">O novo concurso da RTP com apresentação de José Pedro Vasconcelos.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230173800 +0000" stop="20261230190700 +0000" channel="RTP Mundo">
     <title lang="en">Portugal em Rede</title>
-    <desc lang="en">Programa de informau00e7u00e3o centrado no pau00eds e nas regiu00f5es, com Sandra Fernandes Pereira.</desc>
+    <desc lang="en">Programa de informação centrado no país e nas regiões, com Sandra Fernandes Pereira.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230190700 +0000" stop="20261230195800 +0000" channel="RTP Mundo">
-    <title lang="en">O Preu00e7o Certo</title>
+    <title lang="en">O Preço Certo</title>
     <desc lang="en">No.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230195800 +0000" stop="20261230210100 +0000" channel="RTP Mundo">
     <title lang="en">Telejornal</title>
-    <desc lang="en">A mais rigorosa seleu00e7u00e3o de notu00edcias, todos os dias u00e0s 20h00.</desc>
+    <desc lang="en">A mais rigorosa seleção de notícias, todos os dias às 20h00.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230210100 +0000" stop="20261230212800 +0000" channel="RTP Mundo">
@@ -53963,42 +52739,42 @@
   </programme>
   <programme start="20261230222100 +0000" stop="20261230224600 +0000" channel="RTP Mundo">
     <title lang="en">Porta Premium</title>
-    <desc lang="en">Uma comu00e9dia sobre a crise da habitau00e7u00e3o em Portugal.</desc>
+    <desc lang="en">Uma comédia sobre a crise da habitação em Portugal.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230224600 +0000" stop="20261230231300 +0000" channel="RTP Mundo">
     <title lang="en">Porta Premium</title>
-    <desc lang="en">Uma comu00e9dia sobre a crise da habitau00e7u00e3o em Portugal.</desc>
+    <desc lang="en">Uma comédia sobre a crise da habitação em Portugal.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230231300 +0000" stop="20261230234400 +0000" channel="RTP Mundo">
     <title lang="en">Porta Premium</title>
-    <desc lang="en">Uma comu00e9dia sobre a crise da habitau00e7u00e3o em Portugal.</desc>
+    <desc lang="en">Uma comédia sobre a crise da habitação em Portugal.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230234400 +0000" stop="20261230235700 +0000" channel="RTP Mundo">
-    <title lang="en">A Essu00eancia</title>
-    <desc lang="en">O vinho portuguu00eas e o seu mercado.</desc>
+    <title lang="en">A Essência</title>
+    <desc lang="en">O vinho português e o seu mercado.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261230235700 +0000" stop="20261231010000 +0000" channel="RTP Mundo">
     <title lang="en">24 Horas</title>
-    <desc lang="en">Ou00a0essencial da informau00e7u00e3o u00e0 meia-noite e as primeiras pu00e1ginas dos jornais com anu00e1lise em antena.</desc>
+    <desc lang="en">O essencial da informação à meia-noite e as primeiras páginas dos jornais com análise em antena.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231010000 +0000" stop="20261231020200 +0000" channel="RTP Mundo">
-    <title lang="en">Notu00edcias do Atlu00e2ntico</title>
-    <desc lang="en">A aproximau00e7u00e3o da diu00e1spora com origem nas regiu00f5es autu00f3nomas dos Au00e7ores e da Madeira, com os assuntos que marcam a atualidade destas ilhas.</desc>
+    <title lang="en">Notícias do Atlântico</title>
+    <desc lang="en">A aproximação da diáspora com origem nas regiões autónomas dos Açores e da Madeira, com os assuntos que marcam a atualidade destas ilhas.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231020200 +0000" stop="20261231025100 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231025100 +0000" stop="20261231033100 +0000" channel="RTP Mundo">
     <title lang="en">Bem-vindos a Beirais</title>
-    <desc lang="en">Quando nu00e3o podes voltar a falhar, o sucesso u00e9 o u00fanico caminho possu00edvel.</desc>
+    <desc lang="en">Quando não podes voltar a falhar, o sucesso é o único caminho possível.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231033100 +0000" stop="20261231042400 +0000" channel="RTP Mundo">
@@ -54016,48 +52792,48 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261231054700 +0000" stop="20261231060000 +0000" channel="RTP Mundo">
-    <title lang="en">A Essu00eancia</title>
-    <desc lang="en">O vinho portuguu00eas e o seu mercado.</desc>
+    <title lang="en">A Essência</title>
+    <desc lang="en">O vinho português e o seu mercado.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231060000 +0000" stop="20261231100000 +0000" channel="RTP Mundo">
     <title lang="en">Bom Dia Portugal</title>
-    <desc lang="en">E porque u00e9 de manhu00e3 que comeu00e7a o dia, entu00e3o inicie-o na nossa companhia!</desc>
+    <desc lang="en">E porque é de manhã que começa o dia, então inicie-o na nossa companhia!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231100000 +0000" stop="20261231125800 +0000" channel="RTP Mundo">
     <title lang="en">Adeus 2026</title>
-    <desc lang="en">Despeu00e7a-se de 2026 com a RTP!</desc>
+    <desc lang="en">Despeça-se de 2026 com a RTP!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231125800 +0000" stop="20261231141500 +0000" channel="RTP Mundo">
     <title lang="en">Jornal da Tarde</title>
-    <desc lang="en">Assim que a tarde comeu00e7a, ju00e1 temos para si as notu00edcias do dia.</desc>
+    <desc lang="en">Assim que a tarde começa, já temos para si as notícias do dia.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231141500 +0000" stop="20261231143000 +0000" channel="RTP Mundo">
     <title lang="en">Hora da Sorte - Lotaria Popular</title>
-    <desc lang="en">Conheu00e7a os nu00fameros.</desc>
+    <desc lang="en">Conheça os números.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231143000 +0000" stop="20261231173000 +0000" channel="RTP Mundo">
     <title lang="en">Adeus 2026</title>
-    <desc lang="en">Despeu00e7a-se de 2026 com a RTP!</desc>
+    <desc lang="en">Despeça-se de 2026 com a RTP!</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231173000 +0000" stop="20261231190700 +0000" channel="RTP Mundo">
     <title lang="en">Portugal em Rede</title>
-    <desc lang="en">Programa de informau00e7u00e3o centrado no pau00eds e nas regiu00f5es, com Sandra Fernandes Pereira.</desc>
+    <desc lang="en">Programa de informação centrado no país e nas regiões, com Sandra Fernandes Pereira.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231190700 +0000" stop="20261231195800 +0000" channel="RTP Mundo">
-    <title lang="en">O Preu00e7o Certo</title>
+    <title lang="en">O Preço Certo</title>
     <desc lang="en">No.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231195800 +0000" stop="20261231210100 +0000" channel="RTP Mundo">
     <title lang="en">Telejornal</title>
-    <desc lang="en">A mais rigorosa seleu00e7u00e3o de notu00edcias, todos os dias u00e0s 20h00.</desc>
+    <desc lang="en">A mais rigorosa seleção de notícias, todos os dias às 20h00.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261231210100 +0000" stop="20261231221500 +0000" channel="RTP Mundo">
@@ -54066,8 +52842,8 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261231221500 +0000" stop="20270101011500 +0000" channel="RTP Mundo">
-    <title lang="en">O Preu00e7o Certo - A Grande Passagem de Ano</title>
-    <desc lang="en">Uma noite especial, muitos motivos para sorrir e a festa de Passagem de Ano faz-se na RTP, com o Preu00e7o Certo!</desc>
+    <title lang="en">O Preço Certo - A Grande Passagem de Ano</title>
+    <desc lang="en">Uma noite especial, muitos motivos para sorrir e a festa de Passagem de Ano faz-se na RTP, com o Preço Certo!</desc>
     <category lang="en">News</category>
   </programme>
   <programme channel="RTS1 CH" start="20261228032000 +0000" stop="20261228041000 +0000">
@@ -71009,13 +69785,13 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228050000 +0100" stop="20261228055000 +0100" channel="M4 Sport">
     <title lang="hu">Tour de Hongrie-összefoglaló</title>
     <desc lang="hu">(52' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261228055000 +0100" stop="20261228070000 +0100" channel="M4 Sport">
     <title lang="hu">Vívó Európa-bajnokság</title>
     <sub-title lang="hu">Férfi párbajtőr csapat és női kard csapat</sub-title>
     <desc lang="hu">(62' - ism.) Férfi párbajtőr csapat és női kard csapat.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71023,7 +69799,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228070000 +0100" stop="20261228071500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71031,7 +69807,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228071500 +0100" stop="20261228073000 +0100" channel="M4 Sport">
     <title lang="hu">Vízilabda magazin</title>
     <desc lang="hu">(12' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>4</value>
     </star-rating>
@@ -71040,7 +69816,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Vívó Európa-bajnokság</title>
     <sub-title lang="hu">Női tőr csapat és férfi kard</sub-title>
     <desc lang="hu">(52' - ism.) Női tőr csapat és férfi kard.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71048,7 +69824,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228082500 +0100" stop="20261228100000 +0100" channel="M4 Sport">
     <title lang="hu">Úszó Eb 2026: Párizs, az érmek városa</title>
     <desc lang="hu">(87' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71056,7 +69832,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228100000 +0100" stop="20261228101000 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71065,7 +69841,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Belgium - Szenegál mérkőzés a 16 közé jutásért</sub-title>
     <desc lang="hu">(156' - ism.) Belgium - Szenegál mérkőzés a 16 közé jutásért.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71073,7 +69849,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228130000 +0100" stop="20261228131000 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71081,18 +69857,18 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228131000 +0100" stop="20261228143000 +0100" channel="M4 Sport">
     <title lang="hu">Forma 1 2026</title>
     <desc lang="hu">(80' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261228143000 +0100" stop="20261228170000 +0100" channel="M4 Sport">
     <title lang="hu">Sport 2026</title>
     <desc lang="hu">(143' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261228170000 +0100" stop="20261228173500 +0100" channel="M4 Sport">
     <title lang="hu">Jégkorong Erste Liga</title>
     <sub-title lang="hu">UTE - FEHA 19 mérkőzés</sub-title>
     <desc lang="hu">(120' - Premier) UTE - FEHA 19 mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>7</value>
     </star-rating>
@@ -71100,7 +69876,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228173500 +0100" stop="20261228191500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71109,7 +69885,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Futsal NBI</title>
     <sub-title lang="hu">Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés</sub-title>
     <desc lang="hu">(100' - Premier) Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71117,7 +69893,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261228201000 +0100" stop="20261228213000 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71126,7 +69902,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Németország - Paraguay mérkőzés a 16 közé jutásért</sub-title>
     <desc lang="hu">(162' - ism.) Németország - Paraguay mérkőzés a 16 közé jutásért.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71138,7 +69914,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229005000 +0100" stop="20261229011500 +0100" channel="M4 Sport">
     <title lang="hu">Kékek</title>
     <desc lang="hu">(23' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>12</value>
     </star-rating>
@@ -71147,7 +69923,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Jégkorong Erste Liga</title>
     <sub-title lang="hu">UTE - FEHA 19 mérkőzés</sub-title>
     <desc lang="hu">(120' - ism.) UTE - FEHA 19 mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>7</value>
     </star-rating>
@@ -71156,7 +69932,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Futsal NBI</title>
     <sub-title lang="hu">Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés</sub-title>
     <desc lang="hu">(95' - ism.) Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71164,12 +69940,12 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229050000 +0100" stop="20261229070000 +0100" channel="M4 Sport">
     <title lang="hu">Kajak-Kenu Európa-bajnokság</title>
     <desc lang="hu">(112' - ism.).</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
   </programme>
   <programme start="20261229070000 +0100" stop="20261229071500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71178,7 +69954,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Jégkorong Erste Liga</title>
     <sub-title lang="hu">UTE - FEHA 19 mérkőzés</sub-title>
     <desc lang="hu">(120' - ism.) UTE - FEHA 19 mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>7</value>
     </star-rating>
@@ -71186,7 +69962,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229093000 +0100" stop="20261229100000 +0100" channel="M4 Sport">
     <title lang="hu">Csak az ETO</title>
     <desc lang="hu">(26' - Premier).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>3</value>
     </star-rating>
@@ -71194,7 +69970,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229100000 +0100" stop="20261229101500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71203,7 +69979,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Argentína - Zöld-foki köztársaság mérkőzés a 16 közé jutásért</sub-title>
     <desc lang="hu">(147' - ism.) Argentína - Zöld-foki köztársaság mérkőzés a 16 közé jutásért.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71211,7 +69987,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229130000 +0100" stop="20261229131500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71219,7 +69995,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229131500 +0100" stop="20261229133000 +0100" channel="M4 Sport">
     <title lang="hu">Vízilabda magazin</title>
     <desc lang="hu">(12' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>4</value>
     </star-rating>
@@ -71228,12 +70004,12 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Terepkerékpár világkupa-sorozat</title>
     <sub-title lang="hu">Női verseny - Besancon, Franciaország</sub-title>
     <desc lang="hu">(70' - Premier) Női verseny - Besancon, Franciaország.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
   </programme>
   <programme start="20261229144000 +0100" stop="20261229151000 +0100" channel="M4 Sport">
     <title lang="hu">Kékek</title>
     <desc lang="hu">(23' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>12</value>
     </star-rating>
@@ -71246,7 +70022,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229161000 +0100" stop="20261229163000 +0100" channel="M4 Sport">
     <title lang="hu">Vízilabda magazin</title>
     <desc lang="hu">(12' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>4</value>
     </star-rating>
@@ -71254,7 +70030,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229163000 +0100" stop="20261229170000 +0100" channel="M4 Sport">
     <title lang="hu">Fradi Tv</title>
     <desc lang="hu">(26' - Premier).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>23</value>
     </star-rating>
@@ -71262,7 +70038,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229170000 +0100" stop="20261229171500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71271,7 +70047,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Futsal NBI</title>
     <sub-title lang="hu">Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés</sub-title>
     <desc lang="hu">(95' - ism.) Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71280,7 +70056,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Brazília - Norvégia nyolcaddöntő mérkőzés</sub-title>
     <desc lang="hu">(113' - ism.) Brazília - Norvégia nyolcaddöntő mérkőzés.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71288,7 +70064,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261229210000 +0100" stop="20261229211500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71297,7 +70073,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Argentína - Egyiptom nyolcaddöntő mérkőzés</sub-title>
     <desc lang="hu">(112' - ism.) Argentína - Egyiptom nyolcaddöntő mérkőzés.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71306,7 +70082,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Terepkerékpár világkupa-sorozat</title>
     <sub-title lang="hu">Női verseny - Besancon, Franciaország</sub-title>
     <desc lang="hu">(65' - ism.) Női verseny - Besancon, Franciaország.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
   </programme>
   <programme start="20261230003000 +0100" stop="20261230013500 +0100" channel="M4 Sport">
     <title lang="hu">Terepkerékpár világkupa-sorozat</title>
@@ -71316,13 +70092,13 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261230013500 +0100" stop="20261230023000 +0100" channel="M4 Sport">
     <title lang="hu">Tour de Hongrie-összefoglaló</title>
     <desc lang="hu">(52' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261230023000 +0100" stop="20261230045000 +0100" channel="M4 Sport">
     <title lang="hu">Női röplabda Európa-bajnokság</title>
     <sub-title lang="hu">Olaszország - Törökország döntő</sub-title>
     <desc lang="hu">(133' - ism.) Olaszország - Törökország döntő.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71331,7 +70107,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Futsal NBI</title>
     <sub-title lang="hu">Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés</sub-title>
     <desc lang="hu">(95' - ism.) Vehir.hu Futsal Veszprém - Á Stúdió Futsal Nyíregyháza mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71339,12 +70115,12 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261230063000 +0100" stop="20261230070000 +0100" channel="M4 Sport">
     <title lang="hu">Vívó magazin</title>
     <desc lang="hu">(26' - Premier).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261230070000 +0100" stop="20261230071000 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71353,7 +70129,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Terepkerékpár világkupa-sorozat</title>
     <sub-title lang="hu">Női verseny - Besancon, Franciaország</sub-title>
     <desc lang="hu">(65' - ism.) Női verseny - Besancon, Franciaország.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
   </programme>
   <programme start="20261230082000 +0100" stop="20261230093000 +0100" channel="M4 Sport">
     <title lang="hu">Terepkerékpár világkupa-sorozat</title>
@@ -71363,18 +70139,18 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261230093000 +0100" stop="20261230100000 +0100" channel="M4 Sport">
     <title lang="hu">#csak a Honvéd</title>
     <desc lang="hu">(26' - Premier).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261230100000 +0100" stop="20261230105000 +0100" channel="M4 Sport">
     <title lang="hu">69. MBH Bank, az Év Sportolója Gála sajtótájékoztató</title>
     <desc lang="hu">(Premier).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261230105000 +0100" stop="20261230130000 +0100" channel="M4 Sport">
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Mexikó - Anglia nyolcaddöntő mérkőzés</sub-title>
     <desc lang="hu">(113' - ism.) Mexikó - Anglia nyolcaddöntő mérkőzés.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71382,7 +70158,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261230130000 +0100" stop="20261230131500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71391,7 +70167,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Spanyolország - Belgium negyeddöntő mérkőzés</sub-title>
     <desc lang="hu">(107' - ism.) Spanyolország - Belgium negyeddöntő mérkőzés.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71399,13 +70175,13 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261230152000 +0100" stop="20261230165000 +0100" channel="M4 Sport">
     <title lang="hu">Forma 1 2026</title>
     <desc lang="hu">(80' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
   </programme>
   <programme start="20261230165000 +0100" stop="20261230173500 +0100" channel="M4 Sport">
     <title lang="hu">Jégkorong Erste Liga</title>
     <sub-title lang="hu">DVTK Jegesmedvék - UTE mérkőzés</sub-title>
     <desc lang="hu">(120' - Premier) DVTK Jegesmedvék - UTE mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>7</value>
     </star-rating>
@@ -71413,7 +70189,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261230173500 +0100" stop="20261230191500 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71422,7 +70198,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Férfi kosárlabda NB I</title>
     <sub-title lang="hu">Délút SZTE-Szedeák - Kometa-KVGY Kaposvári KK mérkőzés</sub-title>
     <desc lang="hu">(105' - Premier) Délút SZTE-Szedeák - Kometa-KVGY Kaposvári KK mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>1</value>
     </star-rating>
@@ -71430,7 +70206,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261230202000 +0100" stop="20261230215000 +0100" channel="M4 Sport">
     <title lang="hu">Sporthíradó</title>
     <desc lang="hu">Élő műsor.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>15</value>
     </star-rating>
@@ -71439,7 +70215,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">FIFA labdarúgó világbajnokság</title>
     <sub-title lang="hu">Norvégia - Anglia negyeddöntő mérkőzés</sub-title>
     <desc lang="hu">(145' - ism.) Norvégia - Anglia negyeddöntő mérkőzés.</desc>
-    <country lang="hu">Sv\u00e1jc</country>
+    <country lang="hu">Sv\ájc</country>
     <star-rating>
       <value>18</value>
     </star-rating>
@@ -71447,7 +70223,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
   <programme start="20261231002500 +0100" stop="20261231005500 +0100" channel="M4 Sport">
     <title lang="hu">Fradi Tv</title>
     <desc lang="hu">(26' - ism.).</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>23</value>
     </star-rating>
@@ -71456,7 +70232,7 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
     <title lang="hu">Jégkorong Erste Liga</title>
     <sub-title lang="hu">UTE - FEHA 19 mérkőzés</sub-title>
     <desc lang="hu">(120' - ism.) UTE - FEHA 19 mérkőzés.</desc>
-    <country lang="hu">Magyarorsz\u00e1g</country>
+    <country lang="hu">Magyarorsz\ág</country>
     <star-rating>
       <value>7</value>
     </star-rating>
