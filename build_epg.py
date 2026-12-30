@@ -45,6 +45,7 @@ PIN = {
     "RIK Sat": "RIK.1.cy",                          # RIK Sat's own listings are mostly "RIK HD"/"RIK Sat" filler blocks
     "Comedy Central USA": "Comedy.Central.HD.us2",  # East Coast schedule (there is also a Pacific one)
     "NBC Comedy Vault": "NBC.Comedy.Vault.us2",
+    "PBS Kids Pacific": "PBS.Kids.West.Stream.us2",  # not PBS.KIDS.HD.us2: that is the Eastern schedule, 3 hours earlier
     "TVSlo1": "Slovenija.1.cz",
     "TVSlo2": "Slovenija.2.cz",
     "Eurovision Sport": "UK:.Eurovision.Sport.be",
@@ -129,7 +130,7 @@ CHANNELS = {
     "NRK1":                (["no"], ["NO1"], ["NRK1"]),
     "ORF1 HD":             (["at"], ["AT1"], ["ORF1", "ORF eins"]),
     "PBS WEDQ":            (["us"], ["US_LOCALS1", "US2"], ["~WEDQ4", "~WEDQ DT4"]),   # channel 3.4 only: WEDU, and some entries called just "WEDQ", carry other programmes
-    "PBS Kids Pacific":    (["us"], ["US2"], ["PBS Kids Pacific", "PBS Kids West", "PBS Kids"]),
+    "PBS Kids Pacific":    (["us"], ["US2"], ["PBS Kids West Stream", "PBS Kids West", "PBS Kids Pacific"]),
     "RAI1":                (["it"], ["IT1"], ["Rai 1", "Rai Uno"]),
     "RAI Movie":           (["it"], ["IT1"], ["Rai Movie"]),
     "RAI Storia":          (["it"], ["IT1"], ["Rai Storia"]),
