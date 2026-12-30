@@ -43,7 +43,8 @@ PIN = {
     # "BBC One": "BBC.One.Lon.HD.uk",
     # Checked 28 Dec 2026 against the CY1, GR1, RO1, RO2 and ALL_SOURCES1 feeds:
     "RIK Sat": "RIK.1.cy",                          # RIK Sat's own listings are mostly "RIK HD"/"RIK Sat" filler blocks
-    "H1 Sat": "Armenia.1.fr",                       # French feed, on trial: not yet confirmed to be the international channel
+    "Comedy Central USA": "Comedy.Central.HD.us2",  # East Coast schedule (there is also a Pacific one)
+    "NBC Comedy Vault": "NBC.Comedy.Vault.us2",
     "TVSlo1": "Slovenija.1.cz",
     "TVSlo2": "Slovenija.2.cz",
     "Eurovision Sport": "UK:.Eurovision.Sport.be",
@@ -88,7 +89,7 @@ CHANNELS = {
     "AMC Thrillers":       (["us"], ["AMCCHANNELS1", "US2"], ["AMC Thrillers", "~AMC Thrillers"]),
     "Azteca Uno":          (["mx"], ["MX1"], ["Azteca Uno", "Azteca 1", "~Azteca Uno"]),
     "Arirang TV":          (["kr"], ["KR1"], ["Arirang TV", "Arirang", "Arirang World"]),
-    "H1 Sat":              (["am"], ["FR1"], ["First Channel Global", "1TV Global", "Armenia 1 Global", "Armenia 1 International", "H1 International"]),   # the international channel, not Armenia 1
+    "H1 Sat":              (["am"], [], ["First Channel Global", "1TV Global", "Armenia 1 Global", "Armenia 1 International", "H1 International"]),   # the international channel, not Armenia 1
     "BBC One":             (["uk", "gb"], ["UK1"], ["BBC One", "BBC 1", "BBC One London", "BBC One Lon", "~BBC One"]),
     "BBC Two":             (["uk", "gb"], ["UK1"], ["BBC Two", "BBC 2", "BBC Two England", "~BBC Two"]),
     "BBC Four":            (["uk", "gb"], ["UK1"], ["BBC Four", "BBC 4"]),
@@ -166,6 +167,10 @@ CHANNELS = {
     "NPO1":                (["nl"], ["NL1"], ["NPO 1", "NPO1", "Nederland 1"]),
     "NPO2":                (["nl"], ["NL1"], ["NPO 2", "NPO2", "Nederland 2"]),
     "NPO3":                (["nl"], ["NL1"], ["NPO 3", "NPO3", "Nederland 3"]),
+    "Comedy Central France": (["fr"], ["FR1"], ["Comedy Central"]),
+    "Comedy Central UK":   (["uk", "gb"], ["UK1"], ["ComedyCentHD", "ComedyCentral", "Comedy Central"]),
+    "Comedy Central USA":  (["us"], ["US2"], ["Comedy Central"]),
+    "NBC Comedy Vault":    (["us"], ["US2"], ["NBC Comedy Vault"]),
 }
 
 DROP = {"hd", "sd", "uhd", "fhd", "4k", "hevc", "h265"}   # ignored when comparing names
