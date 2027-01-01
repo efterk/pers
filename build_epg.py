@@ -71,6 +71,17 @@ TIME_FIX_MIN = {
     "RTL Lëtzebuerg": -60,
 }
 
+# Second source for channels whose own feed sometimes stops updating: name -> (feed, exact id).
+# Used only for the time after the first source ends, and only if the two agree where they
+# overlap. (Added 1 Jan 2027: the French feed had no new listings since 30 Dec.)
+BACKUP = {
+    "TF1": ("CH1", "TF1.ch"),
+    "France 2": ("CH1", "France.2.ch"),
+    "France 3": ("CH1", "France.3.ch"),
+    "Melody": ("CH1", "Melody.ch"),
+    "TV Monaco": ("CH1", "TV.Monaco.ch"),
+}
+
 # Playlist name -> (countries, feeds, names the guide may use)
 #  countries: guide channel ids ending in another country code (".cz", ".tr") are
 #             rejected; ids with no country code are allowed but ranked lower.
@@ -401,7 +412,7 @@ def clean_programmes(progs):
     return out
 
 
-def scan_feed(path, wanted, results):
+def scan_feed(path, wanted, results, pins=None):
     """wanted: {playlist_name: (countries, aliases)} still unmatched. Updates results."""
     chans = {}
     for _, el in ET.iterparse(open_feed(path), events=("end",)):
@@ -415,7 +426,7 @@ def scan_feed(path, wanted, results):
             break
     cand = {}   # cid -> [(playlist_name, rank)]
     for pname, (countries, aliases) in wanted.items():
-        pin = PIN.get(pname)
+        pin = (PIN if pins is None else pins).get(pname)
         for cid, (dnames, _) in chans.items():
             if pin:
                 if cid == pin:
@@ -456,6 +467,41 @@ def scan_feed(path, wanted, results):
                                       icon=chans[cid][1], progs=cleaned, score=score)
 
 
+def add_backups(results, names):
+    """Continue channels from BACKUP where their own feed ends (or is missing)."""
+    wanted = {n: BACKUP[n] for n in names if n in BACKUP}
+    found = {}
+    for code in dict.fromkeys(c for c, _ in wanted.values()):
+        ids = {n: cid for n, (c, cid) in wanted.items() if c == code}
+        for path in feed_files(code):
+            try:
+                scan_feed(path, {n: ([], []) for n in ids}, found, pins=ids)
+            except ET.ParseError as e:
+                log(f"  !! {os.path.basename(path)} is not valid XML ({e}); skipped")
+    near = dt.timedelta(minutes=10)
+    for name, extra in found.items():
+        own = results.get(name)
+        if not own:
+            results[name] = dict(extra, fixed=True)
+            log(f"  {name}: no listings in its own feed, using {extra['feed']}")
+            continue
+        shift = dt.timedelta(minutes=TIME_FIX_MIN.get(name, 0))
+        progs = [(st + shift, sp + shift, p) for st, sp, p in own["progs"]]
+        end = max(sp for _, sp, _ in progs)
+        first = extra["progs"][0][0]
+        starts = [st for st, _, _ in extra["progs"]]
+        both = [st for st, _, _ in progs if st >= first]
+        same = sum(any(abs(st - x) <= near for x in starts) for st in both)
+        more = [(max(st, end), sp, p) for st, sp, p in extra["progs"] if sp > end + near]
+        if not more:
+            continue
+        if len(both) >= 3 and same < len(both) / 2:
+            log(f"::warning::{name}: {extra['feed']} disagrees ({same} of {len(both)} times match), not used")
+            continue
+        results[name] = dict(own, progs=progs + more, fixed=True, feed=f"{own['feed']} + {extra['feed']}")
+        log(f"  {name}: continued from {extra['feed']} ({same} of {len(both)} times match)")
+
+
 def main():
     """Builds epg.xml, jellyfin.m3u and epg_report.csv. Returns a summary dict."""
     global NOW
@@ -480,6 +526,8 @@ def main():
     feeds.append(FALLBACK)
 
     for fd in feeds:
+        if fd == FALLBACK:
+            add_backups(results, [n for n, _ in playlist])
         todo = {n: (cfg(n)[0], cfg(n)[2]) for n, _ in playlist
                 if n not in results and (fd == FALLBACK or fd in cfg(n)[1])}
         if not todo:
@@ -512,7 +560,7 @@ def main():
                     ET.SubElement(el, "title").text = PLACEHOLDER_TITLE
                     f.write("  " + ET.tostring(el, encoding="unicode") + "\n")
                 continue
-            shift = dt.timedelta(minutes=TIME_FIX_MIN.get(name, 0))
+            shift = dt.timedelta(minutes=0 if r.get("fixed") else TIME_FIX_MIN.get(name, 0))
             for st, sp, el in r["progs"]:
                 el.set("channel", sid)
                 el.set("start", fmt_time(st + shift))
